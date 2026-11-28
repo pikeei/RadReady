@@ -19,6 +19,8 @@ const pkg = JSON.parse(readFileSync('package.json', 'utf8')) as { version: strin
 const STATIC_FILES: { from: string; to: string }[] = [
   { from: 'node_modules/word-list/words.txt', to: 'dictionary.txt' },
   { from: 'build/icon.png', to: 'icon.png' },
+  { from: 'build/favicon-32.png', to: 'favicon-32.png' },
+  { from: 'build/apple-touch-icon.png', to: 'apple-touch-icon.png' },
   ...readdirSync('node_modules/pdfjs-dist/standard_fonts').map((name) => ({
     from: `node_modules/pdfjs-dist/standard_fonts/${name}`,
     to: `standard_fonts/${name}`
