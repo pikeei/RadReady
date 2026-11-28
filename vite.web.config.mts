@@ -68,7 +68,7 @@ function contentSecurityPolicy(): Plugin {
 
 export default defineConfig({
   root: 'src/web',
-  // Relative paths, so the site works at any address (e.g. https://user.github.io/Ahral/).
+  // Relative paths, so the site works at any address (e.g. https://user.github.io/RadReady/).
   base: './',
   publicDir: false,
   plugins: [react(), tailwindcss(), staticFiles(), contentSecurityPolicy()],

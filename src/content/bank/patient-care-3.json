@@ -2,7 +2,7 @@
   {
     "id": "care-056",
     "area": "patient-care",
-    "topic": "Tubes and lines",
+    "topic": "Patient handling and tubes",
     "stem": "A tracheostomy is",
     "options": [
       "a tube from the nose to the stomach",
@@ -62,7 +62,7 @@
   {
     "id": "care-061",
     "area": "patient-care",
-    "topic": "Medications",
+    "topic": "Contrast media and medications",
     "stem": "Diphenhydramine (Benadryl), often given for mild contrast reactions, is",
     "options": ["an anticoagulant", "an analgesic", "an antihistamine", "an antiemetic"],
     "answer": 2,
@@ -71,7 +71,7 @@
   {
     "id": "care-062",
     "area": "patient-care",
-    "topic": "Medications",
+    "topic": "Contrast media and medications",
     "stem": "Heparin is classified as",
     "options": ["an antihistamine", "an analgesic", "an antiemetic", "an anticoagulant"],
     "answer": 3,
@@ -80,7 +80,7 @@
   {
     "id": "care-063",
     "area": "patient-care",
-    "topic": "Medications",
+    "topic": "Contrast media and medications",
     "stem": "A drug that relieves pain, such as aspirin, is",
     "options": ["an analgesic", "an anticoagulant", "an antipyretic only", "a sedative"],
     "answer": 0,
@@ -89,7 +89,7 @@
   {
     "id": "care-064",
     "area": "patient-care",
-    "topic": "Medications",
+    "topic": "Contrast media and medications",
     "stem": "A diuretic is given to",
     "options": ["prevent blood clotting", "increase urine output", "relieve pain", "reduce fever"],
     "answer": 1,
@@ -149,7 +149,7 @@
   {
     "id": "care-069",
     "area": "patient-care",
-    "topic": "Tubes and lines",
+    "topic": "Patient handling and tubes",
     "stem": "Which statement about a patient with a tracheostomy is true?",
     "options": [
       "The patient can speak normally",
@@ -163,7 +163,7 @@
   {
     "id": "care-070",
     "area": "patient-care",
-    "topic": "Tubes and lines",
+    "topic": "Patient handling and tubes",
     "stem": "A colostomy is",
     "options": [
       "a tube into the bladder",

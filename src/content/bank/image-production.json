@@ -2,7 +2,7 @@
   {
     "id": "image-001",
     "area": "image-production",
-    "topic": "Exposure factors",
+    "topic": "Exposure technique and AEC",
     "stem": "Which exposure factor directly controls the quantity of x-ray photons produced, and so the exposure reaching the image receptor?",
     "options": ["mAs", "kVp", "SID", "Focal spot size"],
     "answer": 0,
@@ -11,7 +11,7 @@
   {
     "id": "image-002",
     "area": "image-production",
-    "topic": "Exposure factors",
+    "topic": "Exposure technique and AEC",
     "stem": "According to the 15% rule, increasing the kilovoltage by 15% will",
     "options": [
       "halve the receptor exposure",
@@ -25,7 +25,7 @@
   {
     "id": "image-003",
     "area": "image-production",
-    "topic": "Technique conversion",
+    "topic": "Exposure technique and AEC",
     "stem": "A good image is made at 70 kVp and 10 mAs. To use 80 kVp while keeping the same receptor exposure, the mAs should be about",
     "options": ["20 mAs", "10 mAs", "5 mAs", "2.5 mAs"],
     "answer": 2,
@@ -34,7 +34,7 @@
   {
     "id": "image-004",
     "area": "image-production",
-    "topic": "Grids",
+    "topic": "Grids and scatter control",
     "stem": "Compared with a nongrid exposure, an 8:1 grid requires the mAs to be multiplied by",
     "options": ["2", "3", "3.5", "4"],
     "answer": 3,
@@ -43,7 +43,7 @@
   {
     "id": "image-005",
     "area": "image-production",
-    "topic": "Grids",
+    "topic": "Grids and scatter control",
     "stem": "A nongrid exposure uses 5 mAs. If a 12:1 grid is added, the new mAs should be",
     "options": ["25 mAs", "10 mAs", "15 mAs", "20 mAs"],
     "answer": 0,
@@ -52,7 +52,7 @@
   {
     "id": "image-006",
     "area": "image-production",
-    "topic": "Technique conversion",
+    "topic": "Exposure technique and AEC",
     "stem": "An exposure at 40 in SID uses 10 mAs. If the SID is changed to 80 in, what mAs will keep the same receptor exposure?",
     "options": ["20 mAs", "40 mAs", "5 mAs", "2.5 mAs"],
     "answer": 1,
@@ -61,7 +61,7 @@
   {
     "id": "image-007",
     "area": "image-production",
-    "topic": "Contrast",
+    "topic": "Image quality and geometry",
     "stem": "Raising the kVp, with the mAs adjusted to keep receptor exposure the same, produces",
     "options": [
       "higher contrast",
@@ -75,7 +75,7 @@
   {
     "id": "image-008",
     "area": "image-production",
-    "topic": "Geometric factors",
+    "topic": "Image quality and geometry",
     "stem": "Which change increases magnification of the part being imaged?",
     "options": ["Decreasing the OID", "Increasing the SID", "Using a smaller focal spot", "Increasing the OID"],
     "answer": 3,
@@ -84,7 +84,7 @@
   {
     "id": "image-009",
     "area": "image-production",
-    "topic": "Geometric factors",
+    "topic": "Image quality and geometry",
     "stem": "Which focal spot setting gives the best recorded detail (spatial resolution)?",
     "options": [
       "The small focal spot",
@@ -98,7 +98,7 @@
   {
     "id": "image-010",
     "area": "image-production",
-    "topic": "Geometric factors",
+    "topic": "Image quality and geometry",
     "stem": "Shape distortion (elongation or foreshortening) is caused by",
     "options": [
       "too little mAs",
@@ -112,7 +112,7 @@
   {
     "id": "image-011",
     "area": "image-production",
-    "topic": "X-ray tube",
+    "topic": "X-ray tube, circuit and beam",
     "stem": "Because the target is angled, the effective focal spot is smaller than the actual focal spot. This is the",
     "options": ["anode heel effect", "inverse square law", "line focus principle", "space charge effect"],
     "answer": 2,
@@ -121,7 +121,7 @@
   {
     "id": "image-012",
     "area": "image-production",
-    "topic": "X-ray tube",
+    "topic": "X-ray tube, circuit and beam",
     "stem": "Because of the anode heel effect, the thicker part of the anatomy should be placed under the",
     "options": ["anode end of the tube", "center of the field only", "collimator", "cathode end of the tube"],
     "answer": 3,
@@ -130,7 +130,7 @@
   {
     "id": "image-013",
     "area": "image-production",
-    "topic": "X-ray tube",
+    "topic": "X-ray tube, circuit and beam",
     "stem": "Tungsten is used for the target because it has a high melting point and a high atomic number of",
     "options": ["74", "42", "56", "82"],
     "answer": 0,
@@ -139,7 +139,7 @@
   {
     "id": "image-014",
     "area": "image-production",
-    "topic": "X-ray production",
+    "topic": "X-ray tube, circuit and beam",
     "stem": "Most of the x-rays in the diagnostic beam are produced when incoming electrons",
     "options": [
       "eject inner-shell electrons of the target",
@@ -153,7 +153,7 @@
   {
     "id": "image-015",
     "area": "image-production",
-    "topic": "X-ray production",
+    "topic": "X-ray tube, circuit and beam",
     "stem": "Characteristic radiation is produced when",
     "options": [
       "an electron is slowed by the nucleus",
@@ -167,7 +167,7 @@
   {
     "id": "image-016",
     "area": "image-production",
-    "topic": "X-ray tube",
+    "topic": "X-ray tube, circuit and beam",
     "stem": "Electrons are freed from the heated cathode filament by",
     "options": ["photoelectric absorption", "rectification", "the line focus principle", "thermionic emission"],
     "answer": 3,
@@ -176,7 +176,7 @@
   {
     "id": "image-017",
     "area": "image-production",
-    "topic": "X-ray tube",
+    "topic": "X-ray tube, circuit and beam",
     "stem": "The anode heel effect is most pronounced with",
     "options": [
       "a short SID and a large image receptor",
@@ -190,7 +190,7 @@
   {
     "id": "image-018",
     "area": "image-production",
-    "topic": "X-ray tube",
+    "topic": "X-ray tube, circuit and beam",
     "stem": "The main advantage of a rotating anode is that it",
     "options": [
       "reduces the focal spot size",
@@ -204,7 +204,7 @@
   {
     "id": "image-019",
     "area": "image-production",
-    "topic": "Tube heat",
+    "topic": "X-ray tube, circuit and beam",
     "stem": "For single-phase equipment, heat units are calculated as",
     "options": ["kVp × mAs × 1.35", "mA × time ÷ kVp", "kVp × mA × time", "kVp ÷ mAs"],
     "answer": 2,
@@ -213,7 +213,7 @@
   {
     "id": "image-020",
     "area": "image-production",
-    "topic": "Grids",
+    "topic": "Grids and scatter control",
     "stem": "Increasing the grid ratio changes",
     "options": [
       "the amount of scatter produced in the patient",
@@ -227,7 +227,7 @@
   {
     "id": "image-021",
     "area": "image-production",
-    "topic": "X-ray circuit",
+    "topic": "X-ray tube, circuit and beam",
     "stem": "Which transformer raises the voltage to the kilovolt level the x-ray tube needs?",
     "options": [
       "Step-up (high-voltage) transformer",
@@ -241,7 +241,7 @@
   {
     "id": "image-022",
     "area": "image-production",
-    "topic": "X-ray circuit",
+    "topic": "X-ray tube, circuit and beam",
     "stem": "Which type of generator has the lowest voltage ripple?",
     "options": ["Single-phase, half-wave", "High-frequency", "Single-phase, full-wave", "Three-phase, six-pulse"],
     "answer": 1,
@@ -250,7 +250,7 @@
   {
     "id": "image-023",
     "area": "image-production",
-    "topic": "Automatic exposure control",
+    "topic": "Exposure technique and AEC",
     "stem": "The backup timer of an automatic exposure control (AEC) serves to",
     "options": [
       "start the exposure",
@@ -264,7 +264,7 @@
   {
     "id": "image-024",
     "area": "image-production",
-    "topic": "Automatic exposure control",
+    "topic": "Exposure technique and AEC",
     "stem": "In most automatic exposure control systems, the ionization chambers are located",
     "options": [
       "in the collimator",
@@ -332,7 +332,7 @@
   {
     "id": "image-031",
     "area": "image-production",
-    "topic": "Grids",
+    "topic": "Grids and scatter control",
     "stem": "A focused grid placed upside down produces",
     "options": [
       "higher contrast throughout",
@@ -346,7 +346,7 @@
   {
     "id": "image-032",
     "area": "image-production",
-    "topic": "Grids",
+    "topic": "Grids and scatter control",
     "stem": "Grid ratio is the",
     "options": [
       "number of lead strips per inch",
@@ -360,7 +360,7 @@
   {
     "id": "image-033",
     "area": "image-production",
-    "topic": "Grids",
+    "topic": "Grids and scatter control",
     "stem": "Compared with a 6:1 grid, a 12:1 grid",
     "options": [
       "removes more scatter but needs more exposure",
@@ -424,7 +424,7 @@
   {
     "id": "image-039",
     "area": "image-production",
-    "topic": "Image quality",
+    "topic": "Image quality and geometry",
     "stem": "A grainy, freckled appearance (quantum mottle) in an image is most often caused by",
     "options": ["too much kVp", "a long SID", "too few photons, such as too little mAs", "a small focal spot"],
     "answer": 2,
@@ -502,7 +502,7 @@
   {
     "id": "image-046",
     "area": "image-production",
-    "topic": "Image quality",
+    "topic": "Image quality and geometry",
     "stem": "The best way to reduce blur from involuntary motion, such as peristalsis, is to use",
     "options": ["a longer SID", "the shortest possible exposure time", "a higher grid ratio", "a smaller focal spot"],
     "answer": 1,
@@ -511,7 +511,7 @@
   {
     "id": "image-047",
     "area": "image-production",
-    "topic": "Geometric factors",
+    "topic": "Image quality and geometry",
     "stem": "Increasing the SID, with the technique adjusted, will",
     "options": [
       "increase magnification",
@@ -525,7 +525,7 @@
   {
     "id": "image-048",
     "area": "image-production",
-    "topic": "Pathology and technique",
+    "topic": "Exposure technique and AEC",
     "stem": "Which condition generally requires an increase in exposure factors?",
     "options": ["Emphysema", "Osteoporosis", "Pneumothorax", "Ascites"],
     "answer": 3,
@@ -534,7 +534,7 @@
   {
     "id": "image-049",
     "area": "image-production",
-    "topic": "Pathology and technique",
+    "topic": "Exposure technique and AEC",
     "stem": "Which condition generally requires a decrease in exposure factors?",
     "options": ["Osteoporosis", "Paget disease", "Pleural effusion", "Pneumonia"],
     "answer": 0,
@@ -543,7 +543,7 @@
   {
     "id": "image-050",
     "area": "image-production",
-    "topic": "Beam restriction",
+    "topic": "Grids and scatter control",
     "stem": "Collimators that automatically adjust the field to the size of the image receptor are called",
     "options": ["cones", "positive beam limitation", "aperture diaphragms", "compensating filters"],
     "answer": 1,

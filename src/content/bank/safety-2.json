@@ -2,7 +2,7 @@
   {
     "id": "safety-051",
     "area": "safety",
-    "topic": "Shielding design",
+    "topic": "Barriers and protective apparel",
     "stem": "The exposure rate in an uncontrolled area, occupied by the general public, must not exceed",
     "options": ["10 mR per week", "100 mR per week", "1 R per week", "50 mR per week"],
     "answer": 0,
@@ -11,7 +11,7 @@
   {
     "id": "safety-052",
     "area": "safety",
-    "topic": "Shielding design",
+    "topic": "Barriers and protective apparel",
     "stem": "The exposure rate in a controlled area, occupied by monitored radiation workers, must not exceed",
     "options": ["10 mR per week", "100 mR per week", "1 R per week", "5 mR per week"],
     "answer": 1,
@@ -20,7 +20,7 @@
   {
     "id": "safety-053",
     "area": "safety",
-    "topic": "Shielding design",
+    "topic": "Barriers and protective apparel",
     "stem": "In shielding design, workload refers to",
     "options": [
       "who occupies the area beyond the wall",
@@ -34,7 +34,7 @@
   {
     "id": "safety-054",
     "area": "safety",
-    "topic": "Shielding design",
+    "topic": "Barriers and protective apparel",
     "stem": "The occupancy factor used in shielding design reflects",
     "options": [
       "how long the beam is on",
@@ -48,7 +48,7 @@
   {
     "id": "safety-055",
     "area": "safety",
-    "topic": "Protective barriers",
+    "topic": "Barriers and protective apparel",
     "stem": "Which of these is a secondary protective barrier?",
     "options": [
       "The radiographic room ceiling",
@@ -62,7 +62,7 @@
   {
     "id": "safety-056",
     "area": "safety",
-    "topic": "Fluoroscopy equipment",
+    "topic": "Fluoroscopy safety",
     "stem": "With high-level fluoroscopy, the tabletop exposure rate may be up to",
     "options": ["5 R/min", "20 R/min", "50 R/min", "100 R/min"],
     "answer": 1,
@@ -71,7 +71,7 @@
   {
     "id": "safety-057",
     "area": "safety",
-    "topic": "Fluoroscopy equipment",
+    "topic": "Fluoroscopy safety",
     "stem": "To meet radiation safety standards, the fluoroscopic exposure switch must be",
     "options": [
       "able to lock on",
@@ -85,7 +85,7 @@
   {
     "id": "safety-058",
     "area": "safety",
-    "topic": "Dose limits",
+    "topic": "Dose limits and pregnancy",
     "stem": "The total gestational equivalent dose limit for the embryo or fetus of a pregnant radiographer is",
     "options": ["0.05 mSv", "0.5 mSv", "1 mSv", "5 mSv"],
     "answer": 3,
@@ -94,7 +94,7 @@
   {
     "id": "safety-059",
     "area": "safety",
-    "topic": "Pregnancy",
+    "topic": "Dose limits and pregnancy",
     "stem": "The embryo is most sensitive to radiation-induced malformations during",
     "options": [
       "weeks 2 to 10, the period of major organogenesis",
@@ -108,7 +108,7 @@
   {
     "id": "safety-060",
     "area": "safety",
-    "topic": "Pregnancy",
+    "topic": "Dose limits and pregnancy",
     "stem": "Which examination is considered high risk for a pregnant patient?",
     "options": ["Chest", "Lumbar spine", "Hand", "Skull"],
     "answer": 1,
@@ -117,7 +117,7 @@
   {
     "id": "safety-061",
     "area": "safety",
-    "topic": "Radiation quantities",
+    "topic": "Units and quantities",
     "stem": "The roentgen is the traditional unit of",
     "options": ["absorbed dose", "radioactivity", "exposure, the ionization produced in air", "effective dose"],
     "answer": 2,
@@ -126,7 +126,7 @@
   {
     "id": "safety-062",
     "area": "safety",
-    "topic": "Radiation quantities",
+    "topic": "Units and quantities",
     "stem": "The rad (radiation absorbed dose) measures",
     "options": [
       "ionization in air",
@@ -140,7 +140,7 @@
   {
     "id": "safety-063",
     "area": "safety",
-    "topic": "Radiation quantities",
+    "topic": "Units and quantities",
     "stem": "The curie is the unit of",
     "options": ["radioactivity (disintegrations per second)", "exposure", "absorbed dose", "effective dose"],
     "answer": 0,
@@ -149,7 +149,7 @@
   {
     "id": "safety-064",
     "area": "safety",
-    "topic": "Radiation quantities",
+    "topic": "Units and quantities",
     "stem": "Air kerma is measured in joules per kilogram. One joule per kilogram of air equals",
     "options": ["1 rad", "1 Gy", "1 Sv", "1 R"],
     "answer": 1,
@@ -158,7 +158,7 @@
   {
     "id": "safety-065",
     "area": "safety",
-    "topic": "Radiation quantities",
+    "topic": "Units and quantities",
     "stem": "The product of absorbed dose, the radiation weighting factor and the tissue weighting factor gives the",
     "options": ["exposure", "air kerma", "effective dose", "linear energy transfer"],
     "answer": 2,
@@ -167,7 +167,7 @@
   {
     "id": "safety-066",
     "area": "safety",
-    "topic": "Radiation quantities",
+    "topic": "Units and quantities",
     "stem": "The tissue weighting factor (Wt) represents",
     "options": [
       "the type of radiation",
@@ -181,7 +181,7 @@
   {
     "id": "safety-067",
     "area": "safety",
-    "topic": "Radiation quantities",
+    "topic": "Units and quantities",
     "stem": "The radiation weighting factor (Wr) depends on",
     "options": ["the type of ionizing radiation", "the tissue irradiated", "the patient's age", "the exposure time"],
     "answer": 0,
@@ -217,7 +217,7 @@
   {
     "id": "safety-071",
     "area": "safety",
-    "topic": "Late effects",
+    "topic": "Radiobiology",
     "stem": "Which of the following is a late somatic effect of radiation?",
     "options": ["Thyroid cancer", "Erythema within a day", "Nausea within hours", "A drop in lymphocytes within days"],
     "answer": 0,
@@ -240,7 +240,7 @@
   {
     "id": "safety-073",
     "area": "safety",
-    "topic": "Protective apparel",
+    "topic": "Barriers and protective apparel",
     "stem": "Lead aprons, gloves and thyroid shields protect the wearer from",
     "options": ["the primary beam", "leakage radiation only", "scattered radiation only", "all radiation equally"],
     "answer": 2,
@@ -258,7 +258,7 @@
   {
     "id": "safety-075",
     "area": "safety",
-    "topic": "Late effects",
+    "topic": "Radiobiology",
     "stem": "Effects noted among early radiology pioneers included",
     "options": [
       "skin erythema, cataracts and genetic damage",
@@ -272,7 +272,7 @@
   {
     "id": "safety-076",
     "area": "safety",
-    "topic": "Inverse square law",
+    "topic": "Time, distance and shielding",
     "stem": "The exposure rate 2 m from a source is 100 mR per hour. At 1 m, it will be",
     "options": ["25 mR per hour", "400 mR per hour", "800 mR per hour", "1,600 mR per hour"],
     "answer": 1,
@@ -281,7 +281,7 @@
   {
     "id": "safety-077",
     "area": "safety",
-    "topic": "Protection principles",
+    "topic": "Time, distance and shielding",
     "stem": "A radiographer stands where the exposure rate is 30 mR per hour for 20 minutes. The exposure received is",
     "options": ["1.5 mR", "5 mR", "10 mR", "30 mR"],
     "answer": 2,
@@ -290,7 +290,7 @@
   {
     "id": "safety-078",
     "area": "safety",
-    "topic": "Beam filtration",
+    "topic": "Radiation physics and filtration",
     "stem": "Two half-value layers reduce a beam's intensity to",
     "options": ["6.25%", "12.5%", "20%", "25%"],
     "answer": 3,
@@ -299,7 +299,7 @@
   {
     "id": "safety-079",
     "area": "safety",
-    "topic": "Beam filtration",
+    "topic": "Radiation physics and filtration",
     "stem": "How many half-value layers are needed to reduce the intensity of a beam to less than 15% of its original value?",
     "options": ["3", "4", "5", "6"],
     "answer": 0,
@@ -308,7 +308,7 @@
   {
     "id": "safety-080",
     "area": "safety",
-    "topic": "Fluoroscopy equipment",
+    "topic": "Fluoroscopy safety",
     "stem": "The protective curtain (drape) hanging from the fluoroscopic tower must be at least",
     "options": ["0.1 mm Pb equivalent", "0.25 mm Pb equivalent", "0.5 mm Pb equivalent", "1.0 mm Pb equivalent"],
     "answer": 1,
@@ -317,7 +317,7 @@
   {
     "id": "safety-081",
     "area": "safety",
-    "topic": "Fluoroscopy equipment",
+    "topic": "Fluoroscopy safety",
     "stem": "A mobile C-arm is used to obtain",
     "options": [
       "static images only",
@@ -331,7 +331,7 @@
   {
     "id": "safety-082",
     "area": "safety",
-    "topic": "Radiation quantities",
+    "topic": "Units and quantities",
     "stem": "Compared with x-rays, alpha particles have a radiation weighting factor that is",
     "options": ["lower", "the same", "zero", "higher"],
     "answer": 3,
@@ -349,7 +349,7 @@
   {
     "id": "safety-084",
     "area": "safety",
-    "topic": "Protective barriers",
+    "topic": "Barriers and protective apparel",
     "stem": "The useful x-ray beam must never be directed at",
     "options": [
       "a primary barrier",
@@ -363,7 +363,7 @@
   {
     "id": "safety-085",
     "area": "safety",
-    "topic": "Protective barriers",
+    "topic": "Barriers and protective apparel",
     "stem": "Any wall toward which the useful x-ray beam can be directed is a",
     "options": ["secondary barrier", "control booth", "primary barrier", "leakage barrier"],
     "answer": 2,
@@ -372,7 +372,7 @@
   {
     "id": "safety-086",
     "area": "safety",
-    "topic": "Protective barriers",
+    "topic": "Barriers and protective apparel",
     "stem": "Secondary radiation, which secondary barriers protect against, consists of",
     "options": [
       "the primary beam only",
@@ -386,7 +386,7 @@
   {
     "id": "safety-087",
     "area": "safety",
-    "topic": "Pregnancy",
+    "topic": "Dose limits and pregnancy",
     "stem": "Which practice helps avoid irradiating an unsuspected pregnancy?",
     "options": [
       "Asking about possible pregnancy before the exam (patient questionnaire)",
@@ -423,7 +423,7 @@
   {
     "id": "safety-090",
     "area": "safety",
-    "topic": "Inverse square law",
+    "topic": "Time, distance and shielding",
     "stem": "A worker standing 3 ft from a source receives 120 mR per hour. Standing 6 ft away for 30 minutes, the worker receives",
     "options": ["60 mR", "30 mR", "7.5 mR", "15 mR"],
     "answer": 3,
@@ -460,7 +460,7 @@
   {
     "id": "safety-093",
     "area": "safety",
-    "topic": "Protection principles",
+    "topic": "Time, distance and shielding",
     "stem": "Along with lead shielding, the most important way to protect yourself from radiation exposure is",
     "options": ["added filtration", "a high-ratio grid", "distance", "a faster imaging system"],
     "answer": 2,

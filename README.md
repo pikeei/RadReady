@@ -1,4 +1,4 @@
-# Ahral
+# RadReady
 
 Turns PDF reading material into practice exams using rule-based text analysis.
 No generative AI, no cloud, no paid services.
@@ -8,7 +8,7 @@ No generative AI, no cloud, no paid services.
 
 ## Use it in your browser
 
-Open **https://pikeei.github.io/Ahral/**. Everything runs inside your browser: the PDF is read
+Open **https://pikeei.github.io/RadReady/**. Everything runs inside your browser: the PDF is read
 on your device and never uploaded, and the site makes no network requests after it loads.
 
 - Your library and scores are saved in the browser's private storage for the site, so they're

@@ -11,7 +11,7 @@
   {
     "id": "care-052",
     "area": "patient-care",
-    "topic": "Contrast media",
+    "topic": "Contrast media and medications",
     "stem": "A vasovagal reaction to a contrast injection typically causes",
     "options": ["tachycardia and hypertension", "bradycardia and hypotension", "hives only", "fever and chills"],
     "answer": 1,
@@ -20,7 +20,7 @@
   {
     "id": "care-053",
     "area": "patient-care",
-    "topic": "Medications",
+    "topic": "Contrast media and medications",
     "stem": "An intermittent injection port, used for patients who need repeated injections, is also called a",
     "options": ["central venous line", "Swan-Ganz catheter", "saline (heparin) lock", "arterial line"],
     "answer": 2,

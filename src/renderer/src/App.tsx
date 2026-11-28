@@ -1,8 +1,6 @@
 import { useEffect, useState } from 'react'
 import type { AppInfo, ExamSummary, ExamView } from '../../shared/api'
-import { DocumentView } from './DocumentView'
 import { ExamRunner } from './ExamRunner'
-import { Library } from './Library'
 import { MockExamRunner } from './MockExamRunner'
 import { Results } from './Results'
 import { Study } from './Study'
@@ -11,15 +9,12 @@ import { Study } from './Study'
 type Restart = (seed: number) => Promise<ExamView>
 
 type Screen =
-  | { name: 'loading' }
   | { name: 'study' }
-  | { name: 'library' }
-  | { name: 'document'; documentId: number }
   | { name: 'exam'; exam: ExamView; restart: Restart }
   | { name: 'results'; summary: ExamSummary; restart: Restart }
 
 export function App() {
-  const [screen, setScreen] = useState<Screen>({ name: 'loading' })
+  const [screen, setScreen] = useState<Screen>({ name: 'study' })
   const [info, setInfo] = useState<AppInfo | null>(null)
   const [backendError, setBackendError] = useState<string | null>(null)
 
@@ -28,8 +23,6 @@ export function App() {
       .getAppInfo()
       .then(setInfo)
       .catch((err: unknown) => setBackendError(String(err)))
-    // The built-in question bank means there is always something to study, so start there.
-    setScreen((now) => (now.name === 'loading' ? { name: 'study' } : now))
   }, [])
 
   async function run(start: Restart, seed?: number) {
@@ -37,35 +30,29 @@ export function App() {
     setScreen({ name: 'exam', exam, restart: start })
   }
 
-  /** Where an exam returns to: its document's page, or Study for the whole study set. */
-  const home = (documentId: number | null): Screen =>
-    documentId === null ? { name: 'study' } : { name: 'document', documentId }
-
+  const study: Screen = { name: 'study' }
   const inExam = screen.name === 'exam'
-  const tab =
-    screen.name === 'study' ? 'study' : screen.name === 'library' || screen.name === 'document' ? 'library' : null
 
   return (
     <div className="flex min-h-screen flex-col bg-paper font-sans text-ink">
       <header className="border-b border-rule">
-        <div className="mx-auto flex min-h-16 max-w-6xl flex-wrap items-center gap-x-10 gap-y-1 px-4 sm:px-8">
-          <h1 className="font-serif text-[26px] font-semibold tracking-tight">RadReady</h1>
-          {!inExam && (
-            <nav aria-label="Main" className="flex grow gap-7 text-[15px]">
-              {(['study', 'library'] as const).map((name) => (
-                <button
-                  key={name}
-                  type="button"
-                  aria-current={tab === name ? 'page' : undefined}
-                  onClick={() => setScreen(name === 'study' ? { name: 'study' } : { name: 'library' })}
-                  className={`border-b-[3px] pt-5 pb-[17px] ${tab === name ? 'border-accent font-semibold' : 'border-transparent text-muted hover:text-ink'}`}
-                >
-                  {name === 'study' ? 'Study' : 'Library'}
-                </button>
-              ))}
-            </nav>
-          )}
-          {!inExam && <span className="label hidden md:inline">Board review · on this device</span>}
+        <div className="mx-auto flex min-h-16 max-w-6xl flex-wrap items-center justify-between gap-x-10 gap-y-1 px-4 sm:px-8">
+          <h1 className="font-serif text-[26px] font-semibold tracking-tight">
+            {/* The name goes home to Study, except mid-exam, where leaving goes through "Quit exam". */}
+            {inExam ? (
+              'RadReady'
+            ) : (
+              <button
+                type="button"
+                className="hover:text-muted"
+                aria-label="RadReady, go to Study"
+                onClick={() => setScreen(study)}
+              >
+                RadReady
+              </button>
+            )}
+          </h1>
+          {!inExam && <span className="label hidden md:inline">Radiography board review</span>}
         </div>
       </header>
 
@@ -82,27 +69,8 @@ export function App() {
           </p>
         )}
 
-        {screen.name === 'loading' && <p className="text-slate-500">Loading…</p>}
-
         {screen.name === 'study' && (
-          <Study
-            onStart={(settings) => run((seed) => window.api.startStudyExam({ ...settings, seed }))}
-            onOpenLibrary={() => setScreen({ name: 'library' })}
-          />
-        )}
-
-        {screen.name === 'library' && <Library onOpen={(documentId) => setScreen({ name: 'document', documentId })} />}
-
-        {screen.name === 'document' && (
-          <>
-            <BackLink onClick={() => setScreen({ name: 'library' })}>All documents</BackLink>
-            <DocumentView
-              key={screen.documentId}
-              documentId={screen.documentId}
-              onStart={(settings) => run((seed) => window.api.startExam(screen.documentId, { ...settings, seed }))}
-              onDeleted={() => setScreen({ name: 'library' })}
-            />
-          </>
+          <Study onStart={(settings) => run((seed) => window.api.startStudyExam({ ...settings, seed }))} />
         )}
 
         {screen.name === 'exam' && screen.exam.mode === 'mock' && (
@@ -113,7 +81,7 @@ export function App() {
               const summary = await window.api.finishExam(screen.exam.examId)
               setScreen({ name: 'results', summary, restart: screen.restart })
             }}
-            onQuit={() => setScreen(home(screen.exam.documentId))}
+            onQuit={() => setScreen(study)}
           />
         )}
 
@@ -125,7 +93,7 @@ export function App() {
               const summary = await window.api.finishExam(screen.exam.examId)
               setScreen({ name: 'results', summary, restart: screen.restart })
             }}
-            onQuit={() => setScreen(home(screen.exam.documentId))}
+            onQuit={() => setScreen(study)}
           />
         )}
 
@@ -133,27 +101,19 @@ export function App() {
           <Results
             summary={screen.summary}
             onRetake={() => void run(screen.restart, screen.summary.seed)}
-            onDone={() => setScreen(home(screen.summary.documentId))}
+            onDone={() => setScreen(study)}
           />
         )}
       </main>
 
-      <footer className="border-t border-slate-200 py-2 text-center text-xs text-slate-400">
+      <footer className="border-t border-rule py-2 text-center text-xs text-muted">
         {info && (
           <>
             RadReady <span data-testid="app-version">{info.appVersion}</span> · {info.platform} · SQLite{' '}
-            <span data-testid="sqlite-version">{info.sqlite}</span> · everything stays on this device
+            <span data-testid="sqlite-version">{info.sqlite}</span> · your progress stays on this device
           </>
         )}
       </footer>
     </div>
-  )
-}
-
-function BackLink({ onClick, children }: { onClick: () => void; children: string }) {
-  return (
-    <button type="button" onClick={onClick} className="mb-4 text-sm text-indigo-700 hover:underline">
-      ← {children}
-    </button>
   )
 }

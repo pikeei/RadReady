@@ -2,7 +2,7 @@
   {
     "id": "proc-051",
     "area": "procedures",
-    "topic": "Landmarks",
+    "topic": "Landmarks and terminology",
     "stem": "The uppermost portion of the iliac crest is at about the level of",
     "options": ["L4–L5", "T12", "L1–L2", "S1–S2"],
     "answer": 0,
@@ -11,7 +11,7 @@
   {
     "id": "proc-052",
     "area": "procedures",
-    "topic": "Shoulder",
+    "topic": "Shoulder girdle and humerus",
     "stem": "The AP shoulder in external rotation places which structure in profile laterally?",
     "options": ["The lesser tubercle", "The greater tubercle", "The coracoid process", "The glenoid fossa"],
     "answer": 1,
@@ -20,7 +20,7 @@
   {
     "id": "proc-053",
     "area": "procedures",
-    "topic": "Shoulder",
+    "topic": "Shoulder girdle and humerus",
     "stem": "Internal rotation of the arm, with the epicondyles perpendicular to the IR, places in profile the",
     "options": [
       "greater tubercle, laterally",
@@ -34,7 +34,7 @@
   {
     "id": "proc-054",
     "area": "procedures",
-    "topic": "Shoulder",
+    "topic": "Shoulder girdle and humerus",
     "stem": "When a trauma patient cannot abduct the arm, a lateral of the proximal humerus is obtained with the",
     "options": [
       "inferosuperior axial projection",
@@ -48,7 +48,7 @@
   {
     "id": "proc-055",
     "area": "procedures",
-    "topic": "Shoulder",
+    "topic": "Shoulder girdle and humerus",
     "stem": "The inferosuperior axial projection of the shoulder requires that the patient",
     "options": ["be able to abduct the arm", "lie prone", "hold the breath on expiration", "keep the arm at the side"],
     "answer": 0,
@@ -57,7 +57,7 @@
   {
     "id": "proc-056",
     "area": "procedures",
-    "topic": "Wrist",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "The tangential projection of the wrist (Gaynor-Hart method) demonstrates the",
     "options": ["scaphoid in profile", "carpal canal", "radial styloid", "distal radioulnar joint"],
     "answer": 1,
@@ -66,7 +66,7 @@
   {
     "id": "proc-057",
     "area": "procedures",
-    "topic": "Elbow",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "With the elbow flexed 90 degrees and the central ray angled 45 degrees toward the shoulder, the projection shows the",
     "options": [
       "olecranon fossa",
@@ -80,7 +80,7 @@
   {
     "id": "proc-058",
     "area": "procedures",
-    "topic": "Elbow",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "The capitulum of the humerus articulates with the",
     "options": ["ulna", "coronoid process", "olecranon process", "radial head"],
     "answer": 3,
@@ -89,7 +89,7 @@
   {
     "id": "proc-059",
     "area": "procedures",
-    "topic": "Foot",
+    "topic": "Foot, ankle and lower leg",
     "stem": "Which projection of the foot best shows the cuboid, the sinus tarsi and the tuberosity of the fifth metatarsal?",
     "options": [
       "Medial oblique, plantar surface 30 degrees to the IR",
@@ -103,7 +103,7 @@
   {
     "id": "proc-060",
     "area": "procedures",
-    "topic": "Foot",
+    "topic": "Foot, ankle and lower leg",
     "stem": "Which projection of the foot shows the spaces between the first and second metatarsals and between the first and second cuneiforms?",
     "options": ["Medial oblique", "Lateral oblique", "Lateral", "Axial plantodorsal"],
     "answer": 1,
@@ -112,7 +112,7 @@
   {
     "id": "proc-061",
     "area": "procedures",
-    "topic": "Terminology",
+    "topic": "Landmarks and terminology",
     "stem": "Turning the foot outward at the ankle is called",
     "options": ["inversion", "plantar flexion", "eversion", "dorsiflexion"],
     "answer": 2,
@@ -121,7 +121,7 @@
   {
     "id": "proc-062",
     "area": "procedures",
-    "topic": "Pelvis",
+    "topic": "Knee, hip and pelvis",
     "stem": "The posterior oblique projection of the acetabulum (Judet method) requires an obliquity of the midsagittal plane of",
     "options": ["15 degrees", "25 degrees", "30 degrees", "45 degrees"],
     "answer": 3,
@@ -130,7 +130,7 @@
   {
     "id": "proc-063",
     "area": "procedures",
-    "topic": "Pelvis",
+    "topic": "Knee, hip and pelvis",
     "stem": "For an AP projection of the sacrum, the central ray is directed",
     "options": ["15 degrees cephalad", "10 degrees caudad", "perpendicular", "30 degrees caudad"],
     "answer": 0,
@@ -139,7 +139,7 @@
   {
     "id": "proc-064",
     "area": "procedures",
-    "topic": "Pelvis",
+    "topic": "Knee, hip and pelvis",
     "stem": "For an AP projection of the coccyx, the central ray is directed",
     "options": ["15 degrees cephalad", "10 degrees caudad", "perpendicular", "25 degrees cephalad"],
     "answer": 1,
@@ -148,7 +148,7 @@
   {
     "id": "proc-065",
     "area": "procedures",
-    "topic": "Lumbar spine",
+    "topic": "Spine",
     "stem": "The articular facets of L5–S1 are best demonstrated in a",
     "options": ["AP projection", "lateral projection", "30-degree oblique", "60-degree oblique"],
     "answer": 2,
@@ -157,7 +157,7 @@
   {
     "id": "proc-066",
     "area": "procedures",
-    "topic": "Thoracic spine",
+    "topic": "Spine",
     "stem": "The thoracic zygapophyseal joints are demonstrated in an oblique position with the",
     "options": [
       "MSP 45 degrees to the IR",
@@ -171,7 +171,7 @@
   {
     "id": "proc-067",
     "area": "procedures",
-    "topic": "Thoracic spine",
+    "topic": "Spine",
     "stem": "The thoracic intervertebral foramina are best demonstrated in the",
     "options": ["lateral projection", "AP projection", "45-degree oblique", "70-degree oblique"],
     "answer": 0,
@@ -180,7 +180,7 @@
   {
     "id": "proc-068",
     "area": "procedures",
-    "topic": "Thoracic spine",
+    "topic": "Spine",
     "stem": "A breathing technique for a lateral thoracic spine is used to",
     "options": [
       "freeze the patient's motion",
@@ -194,7 +194,7 @@
   {
     "id": "proc-069",
     "area": "procedures",
-    "topic": "Skull",
+    "topic": "Skull, sinuses and facial bones",
     "stem": "For a lateral projection of the skull, the interpupillary line is placed",
     "options": ["parallel to the IR", "at 45 degrees to the IR", "perpendicular to the IR", "at 15 degrees to the IR"],
     "answer": 2,
@@ -203,7 +203,7 @@
   {
     "id": "proc-070",
     "area": "procedures",
-    "topic": "Skull",
+    "topic": "Skull, sinuses and facial bones",
     "stem": "The parietoorbital projection (Rhese method), with the zygoma, nose and chin touching the IR, demonstrates the",
     "options": ["mastoid air cells", "sella turcica", "zygomatic arch", "optic canal"],
     "answer": 3,
@@ -212,7 +212,7 @@
   {
     "id": "proc-071",
     "area": "procedures",
-    "topic": "Facial bones",
+    "topic": "Skull, sinuses and facial bones",
     "stem": "A depressed zygomatic arch may be demonstrated by modifying which projection?",
     "options": ["Submentovertical (SMV)", "PA (Caldwell)", "Lateral", "Parietoacanthial (Waters)"],
     "answer": 0,
@@ -221,7 +221,7 @@
   {
     "id": "proc-072",
     "area": "procedures",
-    "topic": "Upper GI",
+    "topic": "Abdomen and GI studies",
     "stem": "In a patient with a hypersthenic body habitus, the stomach usually lies",
     "options": ["low and vertical", "high and horizontal (transverse)", "low and horizontal", "high and vertical"],
     "answer": 1,
@@ -230,7 +230,7 @@
   {
     "id": "proc-073",
     "area": "procedures",
-    "topic": "Upper GI",
+    "topic": "Abdomen and GI studies",
     "stem": "In the PA projection of a hypersthenic stomach, which central ray angle opens up the stomach?",
     "options": ["Perpendicular", "15 degrees caudad", "35 to 45 degrees cephalad", "45 degrees caudad"],
     "answer": 2,
@@ -239,7 +239,7 @@
   {
     "id": "proc-074",
     "area": "procedures",
-    "topic": "Special procedures",
+    "topic": "Urinary and special procedures",
     "stem": "During myelography, contrast is introduced into the",
     "options": ["epidural space", "joint capsule", "spinal veins", "subarachnoid space"],
     "answer": 3,
@@ -248,7 +248,7 @@
   {
     "id": "proc-075",
     "area": "procedures",
-    "topic": "Special procedures",
+    "topic": "Urinary and special procedures",
     "stem": "In ERCP, contrast is introduced through a cannula placed in the",
     "options": [
       "hepatopancreatic ampulla (of Vater)",
@@ -262,7 +262,7 @@
   {
     "id": "proc-076",
     "area": "procedures",
-    "topic": "Special procedures",
+    "topic": "Urinary and special procedures",
     "stem": "ERCP is performed to investigate the",
     "options": ["urinary system", "biliary system and pancreas", "esophagus", "large bowel"],
     "answer": 1,
@@ -271,7 +271,7 @@
   {
     "id": "proc-077",
     "area": "procedures",
-    "topic": "Biliary",
+    "topic": "Abdomen and GI studies",
     "stem": "Which position moves the gallbladder away from the spine?",
     "options": ["RAO", "LPO", "LAO", "AP supine"],
     "answer": 2,
@@ -280,7 +280,7 @@
   {
     "id": "proc-078",
     "area": "procedures",
-    "topic": "Elbow",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "The capitulum of the humerus lies",
     "options": [
       "medial to the trochlea",
@@ -294,7 +294,7 @@
   {
     "id": "proc-079",
     "area": "procedures",
-    "topic": "Elbow",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "To show the radial head free of the ulna in an oblique elbow, the arm is rotated",
     "options": [
       "laterally (external oblique)",
@@ -308,7 +308,7 @@
   {
     "id": "proc-080",
     "area": "procedures",
-    "topic": "Elbow",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "A patient cannot fully extend the elbow. The AP elbow is then taken as",
     "options": [
       "one projection through the forearm only",
@@ -322,7 +322,7 @@
   {
     "id": "proc-081",
     "area": "procedures",
-    "topic": "Elbow",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "The lateral projection of the elbow, flexed 90 degrees, demonstrates which structure in profile?",
     "options": ["Coronoid process", "Radial head, free of the ulna", "Olecranon process", "Capitulum"],
     "answer": 2,
@@ -354,7 +354,7 @@
   {
     "id": "proc-084",
     "area": "procedures",
-    "topic": "Lumbar spine",
+    "topic": "Spine",
     "stem": "For an AP lumbar spine, the patient's knees are flexed to",
     "options": [
       "open the sacroiliac joints",
@@ -368,7 +368,7 @@
   {
     "id": "proc-085",
     "area": "procedures",
-    "topic": "Wrist",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "The PA oblique projection of the wrist (lateral rotation, 45 degrees) best demonstrates the",
     "options": ["pisiform", "hook of the hamate", "trapezium and scaphoid", "lunate and triquetrum"],
     "answer": 2,
@@ -377,7 +377,7 @@
   {
     "id": "proc-086",
     "area": "procedures",
-    "topic": "Wrist",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "The pisiform is best demonstrated free of the other carpals in which projection?",
     "options": ["PA", "Lateral", "PA oblique, lateral rotation", "AP oblique, medial rotation"],
     "answer": 3,
@@ -386,7 +386,7 @@
   {
     "id": "proc-087",
     "area": "procedures",
-    "topic": "Ankle",
+    "topic": "Foot, ankle and lower leg",
     "stem": "In the lateral projection of the ankle, the foot is dorsiflexed to better demonstrate the",
     "options": ["talotibial joint", "calcaneus", "sinus tarsi", "base of the fifth metatarsal"],
     "answer": 0,
@@ -395,7 +395,7 @@
   {
     "id": "proc-088",
     "area": "procedures",
-    "topic": "Abdomen",
+    "topic": "Abdomen and GI studies",
     "stem": "For an AP supine abdomen (KUB), the central ray is usually centered at the level of the",
     "options": ["xiphoid process", "iliac crests", "ASIS", "pubic symphysis"],
     "answer": 1,
@@ -404,7 +404,7 @@
   {
     "id": "proc-089",
     "area": "procedures",
-    "topic": "Upper GI",
+    "topic": "Abdomen and GI studies",
     "stem": "In the LPO position during an upper GI series, barium fills the",
     "options": ["duodenal bulb", "pylorus", "fundus", "antrum"],
     "answer": 2,
@@ -413,7 +413,7 @@
   {
     "id": "proc-090",
     "area": "procedures",
-    "topic": "Small bowel",
+    "topic": "Abdomen and GI studies",
     "stem": "A small bowel series is complete when barium reaches the",
     "options": ["duodenum", "jejunum", "stomach", "cecum, through the ileocecal valve"],
     "answer": 3,
@@ -422,7 +422,7 @@
   {
     "id": "proc-091",
     "area": "procedures",
-    "topic": "Lower GI",
+    "topic": "Abdomen and GI studies",
     "stem": "Which projection is used especially for the rectum during a barium enema?",
     "options": ["Lateral", "LAO", "AP axial", "RPO"],
     "answer": 0,
@@ -431,7 +431,7 @@
   {
     "id": "proc-092",
     "area": "procedures",
-    "topic": "Lower GI",
+    "topic": "Abdomen and GI studies",
     "stem": "During a barium enema, the LAO (and RPO) position best demonstrates the",
     "options": ["right colic (hepatic) flexure", "left colic (splenic) flexure", "cecum", "rectum"],
     "answer": 1,
@@ -440,7 +440,7 @@
   {
     "id": "proc-093",
     "area": "procedures",
-    "topic": "Urinary",
+    "topic": "Urinary and special procedures",
     "stem": "In cystography, contrast is introduced into the bladder",
     "options": ["by intravenous injection", "by mouth", "through a urethral catheter", "through ureteral catheters"],
     "answer": 2,
@@ -449,7 +449,7 @@
   {
     "id": "proc-094",
     "area": "procedures",
-    "topic": "Urinary",
+    "topic": "Urinary and special procedures",
     "stem": "Which study shows the urethra while the patient voids?",
     "options": ["Retrograde pyelogram", "IV urogram", "Cystogram", "Voiding cystourethrogram"],
     "answer": 3,
@@ -458,7 +458,7 @@
   {
     "id": "proc-095",
     "area": "procedures",
-    "topic": "Special procedures",
+    "topic": "Urinary and special procedures",
     "stem": "Arthrography evaluates which type of joint?",
     "options": ["Synovial (diarthrotic)", "Fibrous", "Cartilaginous", "Sutures"],
     "answer": 0,
@@ -467,7 +467,7 @@
   {
     "id": "proc-096",
     "area": "procedures",
-    "topic": "Special procedures",
+    "topic": "Urinary and special procedures",
     "stem": "During lower-limb venography, tourniquets above the knee and ankle are used to fill the",
     "options": ["superficial veins", "deep veins", "arteries", "lymph vessels"],
     "answer": 1,
@@ -476,7 +476,7 @@
   {
     "id": "proc-097",
     "area": "procedures",
-    "topic": "Elbow",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "The coronoid process is located on the",
     "options": ["distal radius", "proximal posterior ulna", "proximal anterior ulna", "distal humerus"],
     "answer": 2,
@@ -485,7 +485,7 @@
   {
     "id": "proc-098",
     "area": "procedures",
-    "topic": "Terminology",
+    "topic": "Landmarks and terminology",
     "stem": "A decubitus position is one in which the patient is",
     "options": [
       "erect, with a vertical beam",
@@ -499,7 +499,7 @@
   {
     "id": "proc-099",
     "area": "procedures",
-    "topic": "Cervical spine",
+    "topic": "Spine",
     "stem": "The dens (odontoid process) is part of",
     "options": ["C2, the axis", "C1, the atlas", "C3", "the occipital bone"],
     "answer": 0,
@@ -508,7 +508,7 @@
   {
     "id": "proc-100",
     "area": "procedures",
-    "topic": "Ribs",
+    "topic": "Chest and bony thorax",
     "stem": "To demonstrate the right axillary ribs in an AP oblique projection, the patient is placed in which position?",
     "options": ["LPO", "RPO", "RAO", "PA"],
     "answer": 1,

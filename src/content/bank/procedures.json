@@ -2,7 +2,7 @@
   {
     "id": "proc-001",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "Why is a PA chest exposure made at the end of deep inspiration?",
     "options": [
       "To depress the diaphragm and show as much lung as possible",
@@ -16,7 +16,7 @@
   {
     "id": "proc-002",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "Chest radiographs are taken with the patient erect mainly so that",
     "options": [
       "the heart is magnified",
@@ -30,7 +30,7 @@
   {
     "id": "proc-003",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "A routine lateral chest is usually taken with which side against the image receptor?",
     "options": ["Right side", "Either side, it makes no difference", "Left side", "Posterior surface"],
     "answer": 2,
@@ -39,7 +39,7 @@
   {
     "id": "proc-004",
     "area": "procedures",
-    "topic": "Abdomen",
+    "topic": "Abdomen and GI studies",
     "stem": "A small amount of free air in the abdomen is best shown with an AP projection in which position?",
     "options": ["Right lateral decubitus", "Dorsal decubitus", "Supine", "Left lateral decubitus"],
     "answer": 3,
@@ -48,7 +48,7 @@
   {
     "id": "proc-005",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "A small amount of fluid in the pleural cavity is best shown in the lateral decubitus position with the",
     "options": ["affected side down", "affected side up", "patient supine", "patient prone"],
     "answer": 0,
@@ -57,7 +57,7 @@
   {
     "id": "proc-006",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "A small pneumothorax is best shown in the lateral decubitus position with the",
     "options": ["affected side down", "affected side up", "patient prone", "patient in Trendelenburg"],
     "answer": 1,
@@ -66,7 +66,7 @@
   {
     "id": "proc-007",
     "area": "procedures",
-    "topic": "Shoulder",
+    "topic": "Shoulder girdle and humerus",
     "stem": "The scapular Y projection of the shoulder is used mainly to show",
     "options": [
       "the glenoid fossa in profile",
@@ -80,7 +80,7 @@
   {
     "id": "proc-008",
     "area": "procedures",
-    "topic": "Shoulder",
+    "topic": "Shoulder girdle and humerus",
     "stem": "For the AP oblique projection (Grashey method) of the glenoid fossa, the patient is rotated",
     "options": [
       "15 degrees away from the affected side",
@@ -94,7 +94,7 @@
   {
     "id": "proc-009",
     "area": "procedures",
-    "topic": "Knee",
+    "topic": "Knee, hip and pelvis",
     "stem": "The tunnel view (PA axial, Camp-Coventry method) of the knee demonstrates the",
     "options": ["intercondyloid fossa", "patellofemoral joint", "fibular head", "tibial tuberosity"],
     "answer": 0,
@@ -103,7 +103,7 @@
   {
     "id": "proc-010",
     "area": "procedures",
-    "topic": "Knee",
+    "topic": "Knee, hip and pelvis",
     "stem": "For a lateral knee, the central ray is usually angled",
     "options": ["0 degrees (perpendicular)", "5 degrees cephalad", "15 degrees caudad", "25 degrees cephalad"],
     "answer": 1,
@@ -112,7 +112,7 @@
   {
     "id": "proc-011",
     "area": "procedures",
-    "topic": "Lumbar spine",
+    "topic": "Spine",
     "stem": "A 45-degree oblique of the lumbar spine is performed mainly to show the",
     "options": ["intervertebral foramina", "spinous processes", "zygapophyseal joints", "sacroiliac joints"],
     "answer": 2,
@@ -121,7 +121,7 @@
   {
     "id": "proc-012",
     "area": "procedures",
-    "topic": "Lumbar spine",
+    "topic": "Spine",
     "stem": "The lumbar intervertebral foramina are best demonstrated in which projection?",
     "options": ["AP", "45-degree oblique", "AP axial", "Lateral"],
     "answer": 3,
@@ -130,7 +130,7 @@
   {
     "id": "proc-013",
     "area": "procedures",
-    "topic": "Cervical spine",
+    "topic": "Spine",
     "stem": "The cervical intervertebral foramina are best demonstrated in",
     "options": [
       "45-degree oblique projections",
@@ -144,7 +144,7 @@
   {
     "id": "proc-014",
     "area": "procedures",
-    "topic": "Cervical spine",
+    "topic": "Spine",
     "stem": "The AP open-mouth projection demonstrates",
     "options": [
       "the bodies of C3 to C7",
@@ -158,7 +158,7 @@
   {
     "id": "proc-015",
     "area": "procedures",
-    "topic": "Sinuses",
+    "topic": "Skull, sinuses and facial bones",
     "stem": "In the parietoacanthial projection (Waters method), the orbitomeatal line forms what angle with the image receptor?",
     "options": ["15 degrees", "23 degrees", "37 degrees", "53 degrees"],
     "answer": 2,
@@ -167,7 +167,7 @@
   {
     "id": "proc-016",
     "area": "procedures",
-    "topic": "Sinuses",
+    "topic": "Skull, sinuses and facial bones",
     "stem": "The PA projection (Caldwell method) is used to demonstrate the",
     "options": [
       "sphenoid sinuses",
@@ -181,7 +181,7 @@
   {
     "id": "proc-017",
     "area": "procedures",
-    "topic": "Skull",
+    "topic": "Skull, sinuses and facial bones",
     "stem": "The AP axial projection (Towne method) of the skull, with the central ray 30 degrees caudad to the OML, best demonstrates the",
     "options": ["occipital bone", "frontal bone", "facial bones", "nasal bones"],
     "answer": 0,
@@ -190,7 +190,7 @@
   {
     "id": "proc-018",
     "area": "procedures",
-    "topic": "Skull",
+    "topic": "Skull, sinuses and facial bones",
     "stem": "Which skull projection demonstrates the cranial base, sphenoid sinuses, atlas and odontoid process?",
     "options": ["PA (Caldwell)", "Submentovertical (SMV)", "Parietoacanthial (Waters)", "Lateral"],
     "answer": 1,
@@ -199,7 +199,7 @@
   {
     "id": "proc-019",
     "area": "procedures",
-    "topic": "Wrist",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "Which maneuver better demonstrates the carpal scaphoid?",
     "options": ["Radial flexion", "Dorsiflexion", "Ulnar flexion (deviation)", "Pronation with the fingers extended"],
     "answer": 2,
@@ -208,7 +208,7 @@
   {
     "id": "proc-020",
     "area": "procedures",
-    "topic": "Elbow",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "The medial (internal) oblique projection of the elbow best demonstrates the",
     "options": ["radial head free of the ulna", "olecranon process in profile", "capitulum", "coronoid process"],
     "answer": 3,
@@ -217,7 +217,7 @@
   {
     "id": "proc-021",
     "area": "procedures",
-    "topic": "Humerus",
+    "topic": "Shoulder girdle and humerus",
     "stem": "For a lateral projection of the humerus, the epicondyles are placed",
     "options": ["perpendicular to the IR", "parallel to the IR", "at 45 degrees to the IR", "at 20 degrees to the IR"],
     "answer": 0,
@@ -226,7 +226,7 @@
   {
     "id": "proc-022",
     "area": "procedures",
-    "topic": "Forearm",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "For an AP projection of the forearm, the hand is",
     "options": ["pronated", "supinated", "placed in a lateral position", "in ulnar flexion"],
     "answer": 1,
@@ -235,7 +235,7 @@
   {
     "id": "proc-023",
     "area": "procedures",
-    "topic": "Ankle",
+    "topic": "Foot, ankle and lower leg",
     "stem": "For the mortise projection of the ankle, the leg and foot are rotated",
     "options": ["45 degrees laterally", "90 degrees into a lateral", "15 to 20 degrees medially", "not at all"],
     "answer": 2,
@@ -244,7 +244,7 @@
   {
     "id": "proc-024",
     "area": "procedures",
-    "topic": "Ankle",
+    "topic": "Foot, ankle and lower leg",
     "stem": "The ankle mortise is formed by the",
     "options": ["tibia, fibula and calcaneus", "talus and calcaneus", "tibia and navicular", "tibia, fibula and talus"],
     "answer": 3,
@@ -253,7 +253,7 @@
   {
     "id": "proc-025",
     "area": "procedures",
-    "topic": "Foot",
+    "topic": "Foot, ankle and lower leg",
     "stem": "The subtalar joint is formed by the",
     "options": ["talus and calcaneus", "talus and navicular", "calcaneus and cuboid", "tibia and talus"],
     "answer": 0,
@@ -262,7 +262,7 @@
   {
     "id": "proc-026",
     "area": "procedures",
-    "topic": "Foot",
+    "topic": "Foot, ankle and lower leg",
     "stem": "For the axial (plantodorsal) projection of the calcaneus, the central ray is directed",
     "options": ["15 degrees cephalad", "40 degrees cephalad", "55 degrees caudad", "perpendicular"],
     "answer": 1,
@@ -271,7 +271,7 @@
   {
     "id": "proc-027",
     "area": "procedures",
-    "topic": "Hip",
+    "topic": "Knee, hip and pelvis",
     "stem": "For an AP hip, the affected leg is rotated internally 15 to 20 degrees to",
     "options": [
       "show the lesser trochanter in profile",
@@ -285,7 +285,7 @@
   {
     "id": "proc-028",
     "area": "procedures",
-    "topic": "Hip",
+    "topic": "Knee, hip and pelvis",
     "stem": "If a hip fracture is suspected, the lateral projection taken without moving the leg is the",
     "options": [
       "frog-leg lateral",
@@ -299,7 +299,7 @@
   {
     "id": "proc-029",
     "area": "procedures",
-    "topic": "Upper GI",
+    "topic": "Abdomen and GI studies",
     "stem": "During an upper GI series, which position shows a barium-filled pylorus and duodenum?",
     "options": ["RAO", "LPO", "Left lateral", "AP supine"],
     "answer": 0,
@@ -308,7 +308,7 @@
   {
     "id": "proc-030",
     "area": "procedures",
-    "topic": "Esophagus",
+    "topic": "Abdomen and GI studies",
     "stem": "For an esophagram, which oblique position places the esophagus between the spine and the heart?",
     "options": ["LAO", "RAO", "LPO", "RPO"],
     "answer": 1,
@@ -317,7 +317,7 @@
   {
     "id": "proc-031",
     "area": "procedures",
-    "topic": "Lower GI",
+    "topic": "Abdomen and GI studies",
     "stem": "During a barium enema, the LPO position best demonstrates the",
     "options": ["left colic (splenic) flexure", "rectum", "right colic (hepatic) flexure", "sigmoid colon in profile"],
     "answer": 2,
@@ -326,7 +326,7 @@
   {
     "id": "proc-032",
     "area": "procedures",
-    "topic": "Urinary",
+    "topic": "Urinary and special procedures",
     "stem": "During IV urography, the prone position is recommended mainly to demonstrate",
     "options": ["the upper poles of the kidneys", "the bladder neck", "the renal arteries", "filling of the ureters"],
     "answer": 3,
@@ -335,7 +335,7 @@
   {
     "id": "proc-033",
     "area": "procedures",
-    "topic": "Urinary",
+    "topic": "Urinary and special procedures",
     "stem": "In retrograde pyelography, the contrast agent is introduced",
     "options": [
       "into the ureters through a cystoscope",
@@ -349,7 +349,7 @@
   {
     "id": "proc-034",
     "area": "procedures",
-    "topic": "Terminology",
+    "topic": "Landmarks and terminology",
     "stem": "A patient lying on the back is in which position?",
     "options": ["Prone", "Supine", "Lateral recumbent", "Fowler"],
     "answer": 1,
@@ -358,7 +358,7 @@
   {
     "id": "proc-035",
     "area": "procedures",
-    "topic": "Terminology",
+    "topic": "Landmarks and terminology",
     "stem": "In the RAO position, which surface of the patient is against the image receptor?",
     "options": ["Left posterior", "Right posterior", "Right anterior", "Left anterior"],
     "answer": 2,
@@ -367,7 +367,7 @@
   {
     "id": "proc-036",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "For a PA chest, the shoulders are relaxed and depressed in order to",
     "options": [
       "reduce magnification of the heart",
@@ -381,7 +381,7 @@
   {
     "id": "proc-037",
     "area": "procedures",
-    "topic": "Ribs",
+    "topic": "Chest and bony thorax",
     "stem": "Ribs below the diaphragm are radiographed on",
     "options": ["expiration", "inspiration", "shallow breathing", "a Valsalva maneuver"],
     "answer": 0,
@@ -390,7 +390,7 @@
   {
     "id": "proc-038",
     "area": "procedures",
-    "topic": "Lower GI",
+    "topic": "Abdomen and GI studies",
     "stem": "To open the S-shaped sigmoid colon in an AP projection during a barium enema, the central ray is directed",
     "options": ["perpendicular", "30 to 40 degrees cephalad", "10 degrees caudad", "45 degrees caudad"],
     "answer": 1,
@@ -399,7 +399,7 @@
   {
     "id": "proc-039",
     "area": "procedures",
-    "topic": "Sternum",
+    "topic": "Chest and bony thorax",
     "stem": "The sternum is radiographed in which position, so that it is projected over the heart shadow?",
     "options": ["LPO 45 degrees", "Left lateral", "RAO 15 to 20 degrees", "PA without rotation"],
     "answer": 2,
@@ -408,7 +408,7 @@
   {
     "id": "proc-040",
     "area": "procedures",
-    "topic": "Pelvis",
+    "topic": "Knee, hip and pelvis",
     "stem": "In an AP oblique (LPO) projection of the sacroiliac joints, which joint is demonstrated?",
     "options": ["The left", "Both, equally", "Neither", "The right, the side farther from the IR"],
     "answer": 3,
@@ -417,7 +417,7 @@
   {
     "id": "proc-041",
     "area": "procedures",
-    "topic": "Shoulder",
+    "topic": "Shoulder girdle and humerus",
     "stem": "To demonstrate acromioclavicular joint separation, AP projections of both joints are taken",
     "options": [
       "with and without weights",
@@ -431,7 +431,7 @@
   {
     "id": "proc-042",
     "area": "procedures",
-    "topic": "Cervical spine",
+    "topic": "Spine",
     "stem": "When the open-mouth projection does not show the upper odontoid process well, which projection can supplement it?",
     "options": [
       "Swimmer's lateral",
@@ -445,7 +445,7 @@
   {
     "id": "proc-043",
     "area": "procedures",
-    "topic": "Hand",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "For a PA oblique projection of the hand, the fingers should be",
     "options": [
       "flexed onto the IR",
@@ -459,7 +459,7 @@
   {
     "id": "proc-044",
     "area": "procedures",
-    "topic": "Foot",
+    "topic": "Foot, ankle and lower leg",
     "stem": "For an AP (dorsoplantar) projection of the foot, the central ray is directed",
     "options": [
       "perpendicular to the IR",
@@ -473,7 +473,7 @@
   {
     "id": "proc-045",
     "area": "procedures",
-    "topic": "Knee",
+    "topic": "Knee, hip and pelvis",
     "stem": "A tangential (sunrise) projection of the patella shows the",
     "options": ["patellofemoral articulation", "intercondyloid fossa", "tibial plateau", "fibular head"],
     "answer": 0,
@@ -482,7 +482,7 @@
   {
     "id": "proc-046",
     "area": "procedures",
-    "topic": "Cervical spine",
+    "topic": "Spine",
     "stem": "A lateral cervical spine is usually taken at what SID, to reduce magnification from the large OID?",
     "options": ["40 in", "72 in", "48 in", "30 in"],
     "answer": 1,
@@ -491,7 +491,7 @@
   {
     "id": "proc-047",
     "area": "procedures",
-    "topic": "Cervical spine",
+    "topic": "Spine",
     "stem": "The routine lateral projection of the cervical spine is also known as the",
     "options": ["Fuchs method", "Judd method", "Grandy method", "Ottonello method"],
     "answer": 2,
@@ -500,7 +500,7 @@
   {
     "id": "proc-048",
     "area": "procedures",
-    "topic": "Cervical spine",
+    "topic": "Spine",
     "stem": "For the AP axial projection of the cervical spine, the central ray is directed",
     "options": ["perpendicular", "15 to 20 degrees caudad", "35 degrees cephalad", "15 to 20 degrees cephalad"],
     "answer": 3,
@@ -518,7 +518,7 @@
   {
     "id": "proc-050",
     "area": "procedures",
-    "topic": "Special procedures",
+    "topic": "Urinary and special procedures",
     "stem": "Hysterosalpingography demonstrates",
     "options": [
       "the urinary bladder",

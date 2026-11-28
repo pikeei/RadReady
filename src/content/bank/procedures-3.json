@@ -2,7 +2,7 @@
   {
     "id": "proc-101",
     "area": "procedures",
-    "topic": "Body habitus",
+    "topic": "Abdomen and GI studies",
     "stem": "Which body habitus is the least common, found in about 5% of the population?",
     "options": ["Hypersthenic", "Sthenic", "Hyposthenic", "Asthenic"],
     "answer": 0,
@@ -11,7 +11,7 @@
   {
     "id": "proc-102",
     "area": "procedures",
-    "topic": "Body habitus",
+    "topic": "Abdomen and GI studies",
     "stem": "In an asthenic patient, the gallbladder is usually",
     "options": ["high and lateral", "low and medial", "in the left upper quadrant", "directly over T10"],
     "answer": 1,
@@ -20,7 +20,7 @@
   {
     "id": "proc-103",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "For a PA chest, rolling the shoulders forward",
     "options": [
       "depresses the clavicles",
@@ -34,7 +34,7 @@
   {
     "id": "proc-104",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "Adequate inspiration on a PA chest is shown by at least how many posterior ribs above the diaphragm?",
     "options": ["6", "7", "8", "10"],
     "answer": 3,
@@ -43,7 +43,7 @@
   {
     "id": "proc-105",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "On a PA chest, rotation is shown by",
     "options": [
       "unequal distances between the sternum and the medial ends of the clavicles",
@@ -57,7 +57,7 @@
   {
     "id": "proc-106",
     "area": "procedures",
-    "topic": "Shoulder",
+    "topic": "Shoulder girdle and humerus",
     "stem": "The sternoclavicular joints are best demonstrated with the patient",
     "options": [
       "AP, with the affected side away from the IR",
@@ -71,7 +71,7 @@
   {
     "id": "proc-107",
     "area": "procedures",
-    "topic": "Foot",
+    "topic": "Foot, ankle and lower leg",
     "stem": "The sesamoid bones of the foot are best shown free of superimposition in which projection?",
     "options": ["Dorsoplantar", "Lateral", "Tangential", "Medial oblique"],
     "answer": 2,
@@ -80,7 +80,7 @@
   {
     "id": "proc-108",
     "area": "procedures",
-    "topic": "Cervical spine",
+    "topic": "Spine",
     "stem": "Lateral flexion and extension views of the cervical spine are used to show",
     "options": [
       "the intervertebral foramina",
@@ -94,7 +94,7 @@
   {
     "id": "proc-109",
     "area": "procedures",
-    "topic": "Cervical spine",
+    "topic": "Spine",
     "stem": "In anterior oblique (LAO or RAO) projections of the cervical spine, the intervertebral foramina shown are those",
     "options": ["closer to the IR", "farther from the IR", "on both sides equally", "of the thoracic spine only"],
     "answer": 0,
@@ -103,7 +103,7 @@
   {
     "id": "proc-110",
     "area": "procedures",
-    "topic": "Cervical spine",
+    "topic": "Spine",
     "stem": "In posterior oblique (LPO or RPO) projections of the cervical spine, the foramina shown are",
     "options": [
       "those closer to the IR",
@@ -117,7 +117,7 @@
   {
     "id": "proc-111",
     "area": "procedures",
-    "topic": "Skull",
+    "topic": "Skull, sinuses and facial bones",
     "stem": "The temporomandibular joint is classified as",
     "options": ["synarthrotic", "amphiarthrotic", "diarthrotic, with hinge and planar movements", "a fibrous suture"],
     "answer": 2,
@@ -126,7 +126,7 @@
   {
     "id": "proc-112",
     "area": "procedures",
-    "topic": "Skull",
+    "topic": "Skull, sinuses and facial bones",
     "stem": "For a lateral projection of the sella turcica, the central ray is centered",
     "options": ["at the EAM", "2 in above the EAM", "at the nasion", "3/4 in anterior and superior to the EAM"],
     "answer": 3,
@@ -135,7 +135,7 @@
   {
     "id": "proc-113",
     "area": "procedures",
-    "topic": "Skull",
+    "topic": "Skull, sinuses and facial bones",
     "stem": "The Haas method (PA, central ray 25 degrees cephalad) demonstrates the",
     "options": ["occipital bone and sella turcica", "frontal sinuses", "mandible", "orbits"],
     "answer": 0,
@@ -144,7 +144,7 @@
   {
     "id": "proc-114",
     "area": "procedures",
-    "topic": "Urinary",
+    "topic": "Urinary and special procedures",
     "stem": "Nephrotomography, performed after IV contrast, is mainly used to evaluate",
     "options": [
       "vesicoureteral reflux",
@@ -158,7 +158,7 @@
   {
     "id": "proc-115",
     "area": "procedures",
-    "topic": "Skull",
+    "topic": "Skull, sinuses and facial bones",
     "stem": "The Stenvers position is used to image the",
     "options": ["orbits", "sella turcica", "mastoids and petrous portion", "zygomatic arches"],
     "answer": 2,
@@ -167,7 +167,7 @@
   {
     "id": "proc-116",
     "area": "procedures",
-    "topic": "Pathology",
+    "topic": "Urinary and special procedures",
     "stem": "Intussusception is",
     "options": [
       "an inflammatory joint disorder",
@@ -181,7 +181,7 @@
   {
     "id": "proc-117",
     "area": "procedures",
-    "topic": "Shoulder",
+    "topic": "Shoulder girdle and humerus",
     "stem": "The lateral border of the scapula is also called the",
     "options": ["axillary border", "vertebral border", "superior border", "glenoid border"],
     "answer": 0,
@@ -190,7 +190,7 @@
   {
     "id": "proc-118",
     "area": "procedures",
-    "topic": "Shoulder",
+    "topic": "Shoulder girdle and humerus",
     "stem": "The glenoid fossa of the scapula articulates with the",
     "options": ["clavicle", "head of the humerus", "acromion", "coracoid process"],
     "answer": 1,
@@ -199,7 +199,7 @@
   {
     "id": "proc-119",
     "area": "procedures",
-    "topic": "Knee",
+    "topic": "Knee, hip and pelvis",
     "stem": "The knee is classified as which type of joint?",
     "options": ["Synarthrotic", "Cartilaginous", "Diarthrotic (synovial)", "Fibrous"],
     "answer": 2,
@@ -208,7 +208,7 @@
   {
     "id": "proc-120",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "To show the parts of the lungs behind the clavicles with the patient AP, the central ray is directed",
     "options": ["perpendicular", "15 degrees caudad", "45 degrees cephalad", "15 to 20 degrees cephalad"],
     "answer": 3,
@@ -217,7 +217,7 @@
   {
     "id": "proc-121",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "Chest radiographs are usually taken at a 72-in SID in order to",
     "options": [
       "reduce magnification of the heart",
@@ -231,7 +231,7 @@
   {
     "id": "proc-122",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "For a lateral chest, the patient's arms are",
     "options": [
       "at the sides",
@@ -245,7 +245,7 @@
   {
     "id": "proc-123",
     "area": "procedures",
-    "topic": "Chest",
+    "topic": "Chest and bony thorax",
     "stem": "For a PA chest, the chin is raised to",
     "options": [
       "reduce patient dose",
@@ -259,7 +259,7 @@
   {
     "id": "proc-124",
     "area": "procedures",
-    "topic": "Landmarks",
+    "topic": "Landmarks and terminology",
     "stem": "Which landmark is at about the same level as the pubic symphysis?",
     "options": ["Iliac crest", "ASIS", "Xiphoid process", "Greater trochanter"],
     "answer": 3,
@@ -268,7 +268,7 @@
   {
     "id": "proc-125",
     "area": "procedures",
-    "topic": "Landmarks",
+    "topic": "Landmarks and terminology",
     "stem": "The anterior superior iliac spine (ASIS) is at about the level of",
     "options": ["S1–S2", "L1", "T12", "the coccyx"],
     "answer": 0,
@@ -277,7 +277,7 @@
   {
     "id": "proc-126",
     "area": "procedures",
-    "topic": "Landmarks",
+    "topic": "Landmarks and terminology",
     "stem": "The xiphoid process is at about the level of",
     "options": ["T5", "T9–T10", "L3", "C7"],
     "answer": 1,
@@ -286,7 +286,7 @@
   {
     "id": "proc-127",
     "area": "procedures",
-    "topic": "Landmarks",
+    "topic": "Landmarks and terminology",
     "stem": "The jugular notch is at about the level of",
     "options": ["C5", "T7", "T2–T3", "L1"],
     "answer": 2,
@@ -295,7 +295,7 @@
   {
     "id": "proc-128",
     "area": "procedures",
-    "topic": "Landmarks",
+    "topic": "Landmarks and terminology",
     "stem": "The vertebra prominens, the first spinous process felt at the base of the neck, is",
     "options": ["C1", "C2", "T1", "C7"],
     "answer": 3,
@@ -304,7 +304,7 @@
   {
     "id": "proc-129",
     "area": "procedures",
-    "topic": "Landmarks",
+    "topic": "Landmarks and terminology",
     "stem": "The thyroid cartilage is at about the level of",
     "options": ["C4–C5", "T1", "C1", "T4"],
     "answer": 0,
@@ -313,7 +313,7 @@
   {
     "id": "proc-130",
     "area": "procedures",
-    "topic": "Landmarks",
+    "topic": "Landmarks and terminology",
     "stem": "The gonion (angle of the mandible) is at about the level of",
     "options": ["C1", "C3", "C6", "T1"],
     "answer": 1,
@@ -322,7 +322,7 @@
   {
     "id": "proc-131",
     "area": "procedures",
-    "topic": "Knee",
+    "topic": "Knee, hip and pelvis",
     "stem": "For an AP knee on a patient measuring more than 24 cm from ASIS to tabletop, the central ray is directed",
     "options": ["perpendicular", "5 degrees caudad", "3 to 5 degrees cephalad", "10 degrees caudad"],
     "answer": 2,
@@ -331,7 +331,7 @@
   {
     "id": "proc-132",
     "area": "procedures",
-    "topic": "Knee",
+    "topic": "Knee, hip and pelvis",
     "stem": "For a lateral knee, the knee is flexed about",
     "options": ["90 degrees", "5 degrees", "60 degrees", "20 to 30 degrees"],
     "answer": 3,
@@ -340,7 +340,7 @@
   {
     "id": "proc-133",
     "area": "procedures",
-    "topic": "Lower extremity",
+    "topic": "Foot, ankle and lower leg",
     "stem": "Images of a long bone, such as the tibia and fibula, should include",
     "options": [
       "both the knee and ankle joints",
@@ -354,7 +354,7 @@
   {
     "id": "proc-134",
     "area": "procedures",
-    "topic": "Foot",
+    "topic": "Foot, ankle and lower leg",
     "stem": "For an AP projection of the toes, the central ray is often angled",
     "options": [
       "perpendicular to the IR",
@@ -368,7 +368,7 @@
   {
     "id": "proc-135",
     "area": "procedures",
-    "topic": "Hand",
+    "topic": "Hand, wrist, forearm and elbow",
     "stem": "The fan lateral projection of the hand spreads the fingers to show the",
     "options": ["carpals", "metacarpals superimposed", "phalanges without superimposition", "radiocarpal joint"],
     "answer": 2,

@@ -78,10 +78,15 @@ interface PooledQuestion {
 export class ExamService {
   private readonly sessions = new Map<number, Session>()
 
-  /** bank: the built-in questions everyone gets (tests pass their own). */
+  /**
+   * bank: the built-in questions everyone gets (tests pass their own).
+   * withDocuments: also pool questions from imported PDFs into Study. RadReady no longer offers
+   * importing, so this is off: the study set is the fact-checked bank alone.
+   */
   constructor(
     private readonly db: SqlDatabase,
-    private readonly bank: Question[] = BUILT_IN_BANK
+    private readonly bank: Question[] = BUILT_IN_BANK,
+    private readonly withDocuments = false
   ) {}
 
   listDocuments(): DocumentSummary[] {
@@ -333,7 +338,7 @@ export class ExamService {
       label: question.topic ?? 'Question bank'
     }))
     const glossary: GlossaryEntry[] = []
-    for (const document of listDocuments(this.db)) {
+    for (const document of this.withDocuments ? listDocuments(this.db) : []) {
       const sections = loadSections(this.db, document.id)
       const name = document.fileName.replace(/\.pdf$/i, '')
       for (const q of loadQuestions(this.db, document.id)) {

@@ -166,7 +166,7 @@
   {
     "id": "care-017",
     "area": "patient-care",
-    "topic": "Aseptic technique",
+    "topic": "Infection control",
     "stem": "On a sterile field, which part of a sterile gown is considered sterile?",
     "options": [
       "The front from the chest to the waist, and the sleeves",
@@ -180,7 +180,7 @@
   {
     "id": "care-018",
     "area": "patient-care",
-    "topic": "Aseptic technique",
+    "topic": "Infection control",
     "stem": "Medical asepsis aims to",
     "options": [
       "destroy all microorganisms and spores",
@@ -262,7 +262,7 @@
   {
     "id": "care-026",
     "area": "patient-care",
-    "topic": "Contrast media",
+    "topic": "Contrast media and medications",
     "stem": "Which blood tests should be checked before injecting an iodinated contrast agent to assess kidney function?",
     "options": [
       "Hemoglobin and hematocrit",
@@ -276,7 +276,7 @@
   {
     "id": "care-027",
     "area": "patient-care",
-    "topic": "Contrast media",
+    "topic": "Contrast media and medications",
     "stem": "The normal range for blood creatinine is",
     "options": ["8 to 25 mg/dL", "70 to 110 mg/dL", "0.6 to 1.5 mg/dL", "3.5 to 5.0 mg/dL"],
     "answer": 2,
@@ -285,7 +285,7 @@
   {
     "id": "care-028",
     "area": "patient-care",
-    "topic": "Contrast media",
+    "topic": "Contrast media and medications",
     "stem": "A patient taking metformin for type 2 diabetes receives intravascular iodinated contrast. Metformin is usually withheld after the exam for",
     "options": ["2 hours", "6 hours", "1 week", "48 hours"],
     "answer": 3,
@@ -294,7 +294,7 @@
   {
     "id": "care-029",
     "area": "patient-care",
-    "topic": "Contrast media",
+    "topic": "Contrast media and medications",
     "stem": "Compared with ionic contrast agents, nonionic iodinated contrast agents",
     "options": [
       "have lower osmolality and cause fewer reactions",
@@ -308,7 +308,7 @@
   {
     "id": "care-030",
     "area": "patient-care",
-    "topic": "Contrast media",
+    "topic": "Contrast media and medications",
     "stem": "If a bowel perforation is suspected, the contrast agent of choice for the GI tract is",
     "options": ["barium sulfate", "water-soluble iodinated contrast", "air alone", "oil-based iodinated contrast"],
     "answer": 1,
@@ -317,7 +317,7 @@
   {
     "id": "care-031",
     "area": "patient-care",
-    "topic": "Contrast media",
+    "topic": "Contrast media and medications",
     "stem": "A vascular reaction with dilated capillaries and edema that makes the patient break out in hives is",
     "options": ["epistaxis", "erythema", "urticaria", "syncope"],
     "answer": 2,
@@ -326,7 +326,7 @@
   {
     "id": "care-032",
     "area": "patient-care",
-    "topic": "Contrast media",
+    "topic": "Contrast media and medications",
     "stem": "Contrast agent leaking from a vein into the surrounding tissue is called",
     "options": ["infiltration of the artery", "embolism", "phlebitis", "extravasation"],
     "answer": 3,
@@ -422,7 +422,7 @@
   {
     "id": "care-041",
     "area": "patient-care",
-    "topic": "Patient transfer",
+    "topic": "Patient handling and tubes",
     "stem": "Before moving a patient from a wheelchair to the x-ray table, the radiographer should first",
     "options": [
       "lock the wheelchair's wheels",
@@ -436,7 +436,7 @@
   {
     "id": "care-042",
     "area": "patient-care",
-    "topic": "Patient transfer",
+    "topic": "Patient handling and tubes",
     "stem": "When a patient with weakness on one side moves from a wheelchair to the table, the patient should",
     "options": [
       "lead with the weaker side",
@@ -450,7 +450,7 @@
   {
     "id": "care-043",
     "area": "patient-care",
-    "topic": "Body mechanics",
+    "topic": "Patient handling and tubes",
     "stem": "Good body mechanics when lifting a heavy object include",
     "options": [
       "bending at the waist with straight legs",
@@ -464,7 +464,7 @@
   {
     "id": "care-044",
     "area": "patient-care",
-    "topic": "Patient positioning",
+    "topic": "Patient handling and tubes",
     "stem": "In the Trendelenburg position, the patient lies",
     "options": [
       "with the head raised",
@@ -478,7 +478,7 @@
   {
     "id": "care-045",
     "area": "patient-care",
-    "topic": "Patient positioning",
+    "topic": "Patient handling and tubes",
     "stem": "A supine patient whose head end is raised is in",
     "options": ["Fowler position", "Trendelenburg position", "lithotomy position", "prone position"],
     "answer": 0,
@@ -487,7 +487,7 @@
   {
     "id": "care-046",
     "area": "patient-care",
-    "topic": "Tubes and lines",
+    "topic": "Patient handling and tubes",
     "stem": "A chest tube's drainage collection unit should be kept",
     "options": [
       "above the level of the chest",
@@ -501,7 +501,7 @@
   {
     "id": "care-047",
     "area": "patient-care",
-    "topic": "Tubes and lines",
+    "topic": "Patient handling and tubes",
     "stem": "A urinary drainage bag should be positioned",
     "options": [
       "on the patient's abdomen",
@@ -515,7 +515,7 @@
   {
     "id": "care-048",
     "area": "patient-care",
-    "topic": "Medications",
+    "topic": "Contrast media and medications",
     "stem": "Giving a drug by injection rather than through the digestive tract is called the",
     "options": ["enteral route", "oral route", "sublingual route", "parenteral route"],
     "answer": 3,
@@ -524,7 +524,7 @@
   {
     "id": "care-049",
     "area": "patient-care",
-    "topic": "Medications",
+    "topic": "Contrast media and medications",
     "stem": "The vein most often used for venipuncture to inject contrast is in the",
     "options": ["antecubital fossa", "popliteal fossa", "neck", "foot"],
     "answer": 0,

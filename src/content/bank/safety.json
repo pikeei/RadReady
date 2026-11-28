@@ -2,7 +2,7 @@
   {
     "id": "safety-001",
     "area": "safety",
-    "topic": "Photon interactions",
+    "topic": "Radiation physics and filtration",
     "stem": "Which interaction between diagnostic x-ray photons and tissue contributes most to the patient's absorbed dose?",
     "options": ["Coherent scatter", "Compton scatter", "Photoelectric absorption", "Pair production"],
     "answer": 2,
@@ -11,7 +11,7 @@
   {
     "id": "safety-002",
     "area": "safety",
-    "topic": "Photon interactions",
+    "topic": "Radiation physics and filtration",
     "stem": "Scattered radiation that reaches the radiographer during fluoroscopy comes mainly from which interaction?",
     "options": ["Photoelectric absorption", "Compton scatter", "Coherent scatter", "Characteristic emission"],
     "answer": 1,
@@ -20,7 +20,7 @@
   {
     "id": "safety-003",
     "area": "safety",
-    "topic": "Photon interactions",
+    "topic": "Radiation physics and filtration",
     "stem": "Pair production cannot occur in diagnostic radiography because it needs photon energies of at least",
     "options": ["150 keV", "511 keV", "1.02 MeV", "10 MeV"],
     "answer": 2,
@@ -29,7 +29,7 @@
   {
     "id": "safety-004",
     "area": "safety",
-    "topic": "Photon interactions",
+    "topic": "Radiation physics and filtration",
     "stem": "In which interaction does a low-energy photon change direction without ionizing the atom it meets?",
     "options": ["Coherent (classic) scatter", "Compton scatter", "Photoelectric absorption", "Photodisintegration"],
     "answer": 0,
@@ -38,7 +38,7 @@
   {
     "id": "safety-005",
     "area": "safety",
-    "topic": "Radiation quantities",
+    "topic": "Units and quantities",
     "stem": "Which unit expresses effective dose, the quantity used for occupational dose limits?",
     "options": ["Gray (Gy)", "Sievert (Sv)", "Coulomb per kilogram (C/kg)", "Becquerel (Bq)"],
     "answer": 1,
@@ -47,7 +47,7 @@
   {
     "id": "safety-006",
     "area": "safety",
-    "topic": "Radiation quantities",
+    "topic": "Units and quantities",
     "stem": "The gray (Gy) is the SI unit of",
     "options": ["exposure in air", "absorbed dose", "effective dose", "radioactivity"],
     "answer": 1,
@@ -116,7 +116,7 @@
   {
     "id": "safety-012",
     "area": "safety",
-    "topic": "Dose-response",
+    "topic": "Radiobiology",
     "stem": "Cancer and genetic effects of radiation are described as stochastic. This means",
     "options": [
       "they occur only above a threshold dose",
@@ -130,7 +130,7 @@
   {
     "id": "safety-013",
     "area": "safety",
-    "topic": "Dose-response",
+    "topic": "Radiobiology",
     "stem": "Which of the following is a deterministic (nonstochastic) effect of radiation?",
     "options": ["Leukemia", "Skin erythema", "Genetic mutation", "Thyroid cancer"],
     "answer": 1,
@@ -139,7 +139,7 @@
   {
     "id": "safety-014",
     "area": "safety",
-    "topic": "Dose-response",
+    "topic": "Radiobiology",
     "stem": "Radiation protection standards assume that the risk of cancer and genetic effects follows which dose-response relationship?",
     "options": ["Linear, nonthreshold", "Linear, threshold", "Nonlinear, threshold", "Sigmoid, threshold"],
     "answer": 0,
@@ -148,7 +148,7 @@
   {
     "id": "safety-015",
     "area": "safety",
-    "topic": "Dose-response",
+    "topic": "Radiobiology",
     "stem": "The dose that produces a noticeable reddening of the skin is called the",
     "options": ["threshold erythema exposure", "skin erythema dose (SED)", "median lethal dose", "doubling dose"],
     "answer": 1,
@@ -157,7 +157,7 @@
   {
     "id": "safety-016",
     "area": "safety",
-    "topic": "Late effects",
+    "topic": "Radiobiology",
     "stem": "Which of the following is a late (long-term) effect of radiation exposure?",
     "options": [
       "Nausea and vomiting",
@@ -171,7 +171,7 @@
   {
     "id": "safety-017",
     "area": "safety",
-    "topic": "Cell cycle",
+    "topic": "Radiobiology",
     "stem": "During which phase of the cell cycle is a cell most sensitive to radiation?",
     "options": ["Late S (synthesis)", "G1", "M (mitosis)", "G0 (resting)"],
     "answer": 2,
@@ -180,7 +180,7 @@
   {
     "id": "safety-018",
     "area": "safety",
-    "topic": "Dose limits",
+    "topic": "Dose limits and pregnancy",
     "stem": "Under NCRP recommendations, the annual effective dose limit for an occupationally exposed radiographer is",
     "options": ["1 mSv", "5 mSv", "50 mSv", "500 mSv"],
     "answer": 2,
@@ -198,7 +198,7 @@
   {
     "id": "safety-020",
     "area": "safety",
-    "topic": "Dose limits",
+    "topic": "Dose limits and pregnancy",
     "stem": "Once a radiographer declares a pregnancy, the monthly equivalent dose limit for the embryo or fetus is",
     "options": ["0.05 mSv", "0.5 mSv", "5 mSv", "50 mSv"],
     "answer": 1,
@@ -207,7 +207,7 @@
   {
     "id": "safety-021",
     "area": "safety",
-    "topic": "Dose limits",
+    "topic": "Dose limits and pregnancy",
     "stem": "The annual effective dose limit for a member of the public who is exposed frequently is",
     "options": ["0.1 mSv", "1 mSv", "5 mSv", "50 mSv"],
     "answer": 1,
@@ -216,7 +216,7 @@
   {
     "id": "safety-022",
     "area": "safety",
-    "topic": "Dose limits",
+    "topic": "Dose limits and pregnancy",
     "stem": "The annual equivalent dose limit for the skin and the hands of an occupationally exposed person is",
     "options": ["50 mSv", "150 mSv", "500 mSv", "1000 mSv"],
     "answer": 2,
@@ -225,7 +225,7 @@
   {
     "id": "safety-023",
     "area": "safety",
-    "topic": "Dose limits",
+    "topic": "Dose limits and pregnancy",
     "stem": "A radiography student under 18 years of age has an annual effective dose limit of",
     "options": ["1 mSv", "5 mSv", "10 mSv", "50 mSv"],
     "answer": 0,
@@ -234,7 +234,7 @@
   {
     "id": "safety-024",
     "area": "safety",
-    "topic": "Dose limits",
+    "topic": "Dose limits and pregnancy",
     "stem": "Under NCRP recommendations, the annual equivalent dose limit for the lens of the eye of a radiographer is",
     "options": ["15 mSv", "50 mSv", "150 mSv", "500 mSv"],
     "answer": 2,
@@ -243,7 +243,7 @@
   {
     "id": "safety-025",
     "area": "safety",
-    "topic": "Protection principles",
+    "topic": "Time, distance and shielding",
     "stem": "The three cardinal principles of radiation protection for personnel are",
     "options": [
       "time, distance and shielding",
@@ -257,7 +257,7 @@
   {
     "id": "safety-026",
     "area": "safety",
-    "topic": "Protection principles",
+    "topic": "Time, distance and shielding",
     "stem": "ALARA stands for",
     "options": [
       "as low as reasonably achievable",
@@ -271,7 +271,7 @@
   {
     "id": "safety-027",
     "area": "safety",
-    "topic": "Inverse square law",
+    "topic": "Time, distance and shielding",
     "stem": "A radiographer standing 2 m from a source receives 4 mGy per hour. If the radiographer moves to 4 m, the dose rate becomes",
     "options": ["2 mGy per hour", "1 mGy per hour", "0.5 mGy per hour", "8 mGy per hour"],
     "answer": 1,
@@ -280,7 +280,7 @@
   {
     "id": "safety-028",
     "area": "safety",
-    "topic": "Inverse square law",
+    "topic": "Time, distance and shielding",
     "stem": "Doubling the distance from a source of radiation reduces the exposure rate to",
     "options": ["one half", "one quarter", "one eighth", "one sixteenth"],
     "answer": 1,
@@ -289,7 +289,7 @@
   {
     "id": "safety-029",
     "area": "safety",
-    "topic": "Protective barriers",
+    "topic": "Barriers and protective apparel",
     "stem": "A primary protective barrier in a radiographic room is typically lead of what thickness?",
     "options": ["1/64 inch", "1/32 inch", "1/16 inch", "1/4 inch"],
     "answer": 2,
@@ -298,7 +298,7 @@
   {
     "id": "safety-030",
     "area": "safety",
-    "topic": "Protective barriers",
+    "topic": "Barriers and protective apparel",
     "stem": "The control booth wall protects only from scatter and leakage radiation. It is therefore a",
     "options": ["primary barrier", "secondary barrier", "inherent filter", "beam restrictor"],
     "answer": 1,
@@ -307,7 +307,7 @@
   {
     "id": "safety-031",
     "area": "safety",
-    "topic": "Protective barriers",
+    "topic": "Barriers and protective apparel",
     "stem": "A secondary protective barrier is typically lead of what thickness?",
     "options": ["1/64 inch", "1/32 inch", "1/16 inch", "1/8 inch"],
     "answer": 1,
@@ -316,7 +316,7 @@
   {
     "id": "safety-032",
     "area": "safety",
-    "topic": "Protective apparel",
+    "topic": "Barriers and protective apparel",
     "stem": "The minimum lead equivalent required for a protective apron worn during fluoroscopy is",
     "options": ["0.25 mm Pb", "0.5 mm Pb", "1.0 mm Pb", "1.5 mm Pb"],
     "answer": 1,
@@ -325,7 +325,7 @@
   {
     "id": "safety-033",
     "area": "safety",
-    "topic": "Protective apparel",
+    "topic": "Barriers and protective apparel",
     "stem": "Protective lead gloves used in fluoroscopy must be at least",
     "options": ["0.1 mm Pb equivalent", "0.25 mm Pb equivalent", "0.5 mm Pb equivalent", "1.0 mm Pb equivalent"],
     "answer": 1,
@@ -334,7 +334,7 @@
   {
     "id": "safety-034",
     "area": "safety",
-    "topic": "Fluoroscopy equipment",
+    "topic": "Fluoroscopy safety",
     "stem": "During fluoroscopy, the Bucky slot cover protects the operator by covering the opening left when the Bucky tray is moved to the end of the table. Its minimum lead equivalent is",
     "options": ["0.1 mm Pb", "0.25 mm Pb", "0.5 mm Pb", "1.0 mm Pb"],
     "answer": 1,
@@ -343,7 +343,7 @@
   {
     "id": "safety-035",
     "area": "safety",
-    "topic": "Fluoroscopy equipment",
+    "topic": "Fluoroscopy safety",
     "stem": "A fluoroscopic unit's cumulative timer sounds an alert after how many minutes of beam-on time?",
     "options": ["1", "5", "10", "15"],
     "answer": 1,
@@ -352,7 +352,7 @@
   {
     "id": "safety-036",
     "area": "safety",
-    "topic": "Fluoroscopy equipment",
+    "topic": "Fluoroscopy safety",
     "stem": "The exposure rate at the tabletop for standard fluoroscopy must not exceed",
     "options": ["1 R/min", "5 R/min", "10 R/min", "20 R/min"],
     "answer": 2,
@@ -361,7 +361,7 @@
   {
     "id": "safety-037",
     "area": "safety",
-    "topic": "Fluoroscopy equipment",
+    "topic": "Fluoroscopy safety",
     "stem": "For a stationary fluoroscopic unit, the source-to-skin distance must be at least",
     "options": ["12 inches (30 cm)", "15 inches (38 cm)", "24 inches (60 cm)", "40 inches (100 cm)"],
     "answer": 1,
@@ -370,7 +370,7 @@
   {
     "id": "safety-038",
     "area": "safety",
-    "topic": "Beam filtration",
+    "topic": "Radiation physics and filtration",
     "stem": "Equipment operating above 70 kVp must have total filtration of at least",
     "options": ["0.5 mm Al equivalent", "1.5 mm Al equivalent", "2.5 mm Al equivalent", "5.0 mm Al equivalent"],
     "answer": 2,
@@ -379,7 +379,7 @@
   {
     "id": "safety-039",
     "area": "safety",
-    "topic": "Beam filtration",
+    "topic": "Radiation physics and filtration",
     "stem": "The thickness of material that reduces the intensity of an x-ray beam to half its original value is the",
     "options": ["half-value layer", "tenth-value layer", "inherent filtration", "linear energy transfer"],
     "answer": 0,
@@ -388,7 +388,7 @@
   {
     "id": "safety-040",
     "area": "safety",
-    "topic": "Beam filtration",
+    "topic": "Radiation physics and filtration",
     "stem": "Adding aluminum filtration to the x-ray tube mainly reduces patient dose by",
     "options": [
       "removing low-energy photons that would be absorbed in the skin",
@@ -485,7 +485,7 @@
   {
     "id": "safety-048",
     "area": "safety",
-    "topic": "Pregnant radiographer",
+    "topic": "Dose limits and pregnancy",
     "stem": "A radiographer declares her pregnancy. In addition to the collar dosimeter, she should wear a second dosimeter",
     "options": [
       "at waist level, under the lead apron",
@@ -499,7 +499,7 @@
   {
     "id": "safety-049",
     "area": "safety",
-    "topic": "Mobile radiography",
+    "topic": "Time, distance and shielding",
     "stem": "During a mobile exposure without a protective barrier, the radiographer should stand at least what distance from the patient and the tube, wearing a lead apron?",
     "options": ["1 ft (30 cm)", "3 ft (90 cm)", "6 ft (2 m)", "20 ft (6 m)"],
     "answer": 2,
@@ -508,7 +508,7 @@
   {
     "id": "safety-050",
     "area": "safety",
-    "topic": "Equipment leakage",
+    "topic": "Radiation physics and filtration",
     "stem": "Leakage radiation from the tube housing must not exceed what rate at 1 m from the tube?",
     "options": ["1 mR per hour", "10 mR per hour", "100 mR per hour", "1 R per hour"],
     "answer": 2,

@@ -55,11 +55,10 @@ function headline(readiness: Readiness): string {
 
 interface Props {
   onStart: (settings: Omit<StudySettings, 'seed'>) => Promise<void>
-  onOpenLibrary: () => void
 }
 
 /** Readiness by board content area, and the ways to study: practice by area or topic, or a timed mock exam. */
-export function Study({ onStart, onOpenLibrary }: Props) {
+export function Study({ onStart }: Props) {
   const blueprint = currentBlueprint()
   const [readiness, setReadiness] = useState<Readiness | null>(null)
   const [practiceArea, setPracticeArea] = useState<ContentArea | 'all' | null>(null)
@@ -77,17 +76,7 @@ export function Study({ onStart, onOpenLibrary }: Props) {
 
   if (!readiness) return error ? <ErrorBanner message={error} /> : <p className="text-muted">Loading…</p>
 
-  if (readiness.questionCount === 0) {
-    return (
-      <section className="max-w-xl border-t-[3px] border-ink pt-5">
-        <h2 className="font-serif text-3xl font-medium">Set up your study set</h2>
-        <p className="mt-2 text-muted">Import your review PDFs once on this device.</p>
-        <Button className="mt-5" onClick={onOpenLibrary}>
-          Go to Library
-        </Button>
-      </section>
-    )
-  }
+  if (readiness.questionCount === 0) return <ErrorBanner message="No questions are available." />
 
   const area = practiceArea ?? readiness.weakest ?? 'all'
   const areaLabel = (a: ContentArea | 'all') =>
@@ -95,7 +84,6 @@ export function Study({ onStart, onOpenLibrary }: Props) {
   const mockAvailable = readiness.areas.reduce((sum, a) => sum + a.mockAvailable, 0)
   const topics = area === 'all' ? [] : (readiness.areas.find((x) => x.area === area)?.topics ?? [])
   const topic = topics.some((t) => t.name === practiceTopic) ? practiceTopic : 'all'
-  const fromPdfs = readiness.questionCount - readiness.bankCount
   const mockMinutes = Math.round((mockLength * 210) / 230)
 
   async function start(settings: Omit<StudySettings, 'seed'>) {
@@ -125,9 +113,8 @@ export function Study({ onStart, onOpenLibrary }: Props) {
             {headline(readiness)}
           </h2>
           <p className="mt-5 max-w-[56ch] text-[17px] leading-relaxed text-muted">
-            {readiness.bankCount.toLocaleString()} built-in questions
-            {fromPdfs > 0 && ` and ${fromPdfs.toLocaleString()} from your PDFs`}, by board exam content area. Each strip
-            is a step wedge: the darker it gets, the more you answer correctly.
+            {readiness.bankCount.toLocaleString()} built-in questions, by board exam content area. Each strip is a step
+            wedge: the darker it gets, the more you answer correctly.
           </p>
 
           <table className="mt-10 w-full border-collapse text-[15px]">
