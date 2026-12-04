@@ -96,9 +96,10 @@ test('shows a diagram with the questions that have one', async ({ page }) => {
     if ((await page.locator('.figure svg[role="img"]').count()) > 0) diagrams++
     await page.getByRole('radio').first().click()
     await page.getByRole('button', { name: 'Check answer' }).click()
-    const next = page.getByRole('button', { name: 'Next question' })
-    if ((await next.count()) === 0) break
-    await next.click()
+    // Wait for the answer to be marked before looking for the way on: Next, or results at the end.
+    await expect(page.getByTestId('feedback')).toBeVisible()
+    if ((await page.getByRole('button', { name: 'See results' }).count()) > 0) break
+    await page.getByRole('button', { name: 'Next question' }).click()
   }
   expect(diagrams).toBeGreaterThanOrEqual(2)
 })
