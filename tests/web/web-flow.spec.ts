@@ -70,6 +70,20 @@ test('studies by board exam area: readiness, practice and a timed mock exam', as
   await expect(page.getByRole('list', { name: 'Recent attempts' })).toContainText('Mock exam')
 })
 
+test('review and finish on the last question brings the finish box into view', async ({ page }) => {
+  await page.goto('./')
+  await page.getByLabel('50 questions').check()
+  await page.getByRole('button', { name: 'Begin mock exam' }).click()
+  await page.getByRole('button', { name: 'Question 50', exact: true }).click()
+  await page.getByRole('button', { name: 'Review and finish' }).click()
+  // The box sits below the question map; it must scroll into view, ready to confirm.
+  const confirm = page.getByRole('button', { name: 'Finish and see results' })
+  await expect(confirm).toBeFocused()
+  await expect(confirm).toBeInViewport()
+  await confirm.click()
+  await expect(page.getByTestId('score')).toHaveText(/^\d+%$/)
+})
+
 test('practises one topic, and the header name returns to Study', async ({ page }) => {
   await page.goto('./')
   await page.getByLabel('Area', { exact: true }).selectOption('safety')

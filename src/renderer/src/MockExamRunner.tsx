@@ -22,6 +22,15 @@ export function MockExamRunner({ exam, onFinish, onQuit }: Props) {
   const deadline = useRef(Date.now() + (exam.timeLimitSeconds ?? 0) * 1000)
   const [secondsLeft, setSecondsLeft] = useState(exam.timeLimitSeconds ?? 0)
   const finishing = useRef(false)
+  const finishButton = useRef<HTMLButtonElement>(null)
+
+  // The finish box sits below the question map, often off screen (a 200-question exam has 200
+  // squares above it). Bring it into view and onto the Finish button, or the click looks dead.
+  useEffect(() => {
+    if (confirming !== 'finish') return
+    finishButton.current?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    finishButton.current?.focus({ preventScroll: true })
+  }, [confirming])
 
   const question = exam.questions[position]
   const total = exam.questions.length
@@ -216,7 +225,7 @@ export function MockExamRunner({ exam, onFinish, onQuit }: Props) {
             {flags.size > 0 && ` ${flags.size} ${flags.size === 1 ? 'is' : 'are'} flagged for review.`}
           </p>
           <div className="mt-4 flex flex-wrap gap-3">
-            <Button onClick={() => void finish()} disabled={busy}>
+            <Button ref={finishButton} onClick={() => void finish()} disabled={busy}>
               Finish and see results
             </Button>
             <Button variant="ghost" onClick={() => setConfirming(null)}>
