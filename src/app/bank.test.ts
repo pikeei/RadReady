@@ -1,3 +1,4 @@
+import { readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { CONTENT_AREAS } from '../core/exam/areas'
 import { BANK_PREFIX, BUILT_IN_BANK, toQuestion } from './bank'
@@ -16,7 +17,7 @@ const entry = {
 
 describe('built-in question bank', () => {
   it('has well-formed questions with unique ids, four options and a valid answer', () => {
-    expect(BUILT_IN_BANK.length).toBeGreaterThanOrEqual(400)
+    expect(BUILT_IN_BANK.length).toBeGreaterThanOrEqual(431)
     expect(new Set(BUILT_IN_BANK.map((q) => q.id)).size).toBe(BUILT_IN_BANK.length)
     for (const q of BUILT_IN_BANK) {
       expect(q.id.startsWith(BANK_PREFIX)).toBe(true)
@@ -27,6 +28,23 @@ describe('built-in question bank', () => {
       expect(new Set(texts).size).toBe(4)
       expect(texts).toContain(q.answer)
       expect(q.explanation.length).toBeGreaterThan(20)
+    }
+  })
+
+  it('names only diagrams that exist, and uses every diagram', () => {
+    const files = new Set(
+      readdirSync('src/content/figures')
+        .filter((f) => f.endsWith('.svg'))
+        .map((f) => f.replace(/\.svg$/, ''))
+    )
+    const used = new Set(BUILT_IN_BANK.flatMap((q) => (q.figure ? [q.figure] : [])))
+    expect([...used].filter((id) => !files.has(id))).toEqual([])
+    expect([...files].filter((id) => !used.has(id))).toEqual([])
+    // Each diagram is an accessible image: it says what it shows.
+    for (const id of files) {
+      expect(readFileSync(`src/content/figures/${id}.svg`, 'utf8')).toMatch(
+        /<svg [^>]*role="img"[^>]*aria-label="[^"]{20,}"/
+      )
     }
   })
 

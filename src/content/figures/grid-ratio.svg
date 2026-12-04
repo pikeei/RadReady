@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-label="Cross-section of a grid: tall lead strips separated by narrow interspaces. The strip height h is 2.4 millimeters and the interspace width D is 0.3 millimeters.">
+<line x1="120" y1="20" x2="120" y2="58" stroke="#f2b705" stroke-width="2"/><path d="M115 54 L120 66 L125 54 Z" fill="#f2b705"/><line x1="180" y1="20" x2="180" y2="58" stroke="#f2b705" stroke-width="2"/><path d="M175 54 L180 66 L185 54 Z" fill="#f2b705"/><line x1="240" y1="20" x2="240" y2="58" stroke="#f2b705" stroke-width="2"/><path d="M235 54 L240 66 L245 54 Z" fill="#f2b705"/><line x1="300" y1="20" x2="300" y2="58" stroke="#f2b705" stroke-width="2"/><path d="M295 54 L300 66 L305 54 Z" fill="#f2b705"/><line x1="360" y1="20" x2="360" y2="58" stroke="#f2b705" stroke-width="2"/><path d="M355 54 L360 66 L365 54 Z" fill="#f2b705"/>
+<rect x="96" y="80" width="300" height="120" fill="#ebe6da"/>
+<rect x="100" y="80" width="6" height="120" fill="#16150f"/><rect x="136" y="80" width="6" height="120" fill="#16150f"/><rect x="172" y="80" width="6" height="120" fill="#16150f"/><rect x="208" y="80" width="6" height="120" fill="#16150f"/><rect x="244" y="80" width="6" height="120" fill="#16150f"/><rect x="280" y="80" width="6" height="120" fill="#16150f"/><rect x="316" y="80" width="6" height="120" fill="#16150f"/><rect x="352" y="80" width="6" height="120" fill="#16150f"/><rect x="388" y="80" width="6" height="120" fill="#16150f"/>
+<line x1="74" y1="80" x2="74" y2="200" stroke="#16150f"/><line x1="68" y1="80" x2="80" y2="80" stroke="#16150f"/><line x1="68" y1="200" x2="80" y2="200" stroke="#16150f"/>
+<text x="16" y="144" class="strong">h = 2.4 mm</text>
+<line x1="106" y1="222" x2="136" y2="222" stroke="#16150f"/><line x1="106" y1="216" x2="106" y2="228" stroke="#16150f"/><line x1="136" y1="216" x2="136" y2="228" stroke="#16150f"/>
+<text x="92" y="246" class="strong">D = 0.3 mm</text>
+<text x="250" y="232">LEAD STRIPS</text><line x1="290" y1="220" x2="282" y2="200" stroke="#5e5b52"/>
+<text x="250" y="262">INTERSPACE MATERIAL</text><line x1="300" y1="250" x2="300" y2="200" stroke="#5e5b52"/>
+<text x="340" y="292">NOT TO SCALE</text>
+</svg>

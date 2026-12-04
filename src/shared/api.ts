@@ -123,6 +123,8 @@ export interface ExamQuestionView {
   area?: string
   /** Built-in bank questions only: the question's id ("safety-012"), used when reporting a problem. */
   bankId?: string
+  /** A diagram to show with the question (an id in src/content/figures). */
+  figure?: string
 }
 
 export interface ExamView {
@@ -165,7 +167,7 @@ export interface ExamSummary {
   bySection: SectionScoreView[]
   weakSections: SectionScoreView[]
   /** Every question with what was answered and the feedback, in exam order. */
-  review: (AnswerFeedback & { prompt: string; options?: string[] })[]
+  review: (AnswerFeedback & { prompt: string; options?: string[]; figure?: string })[]
 }
 
 /** The API the preload script exposes to the UI as `window.api`. */

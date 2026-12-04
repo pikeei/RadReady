@@ -99,3 +99,20 @@ body {
     font-size: max(16px, 1em);
   }
 }
+
+/* Question diagrams (src/content/figures): labels in the mono face, ink for the key ones. */
+.figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.figure svg text {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  fill: var(--color-muted);
+}
+.figure svg text.strong {
+  fill: var(--color-ink);
+  font-weight: 500;
+}

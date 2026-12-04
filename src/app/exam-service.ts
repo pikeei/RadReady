@@ -268,6 +268,7 @@ export class ExamService {
           position,
           prompt: item.question.prompt,
           ...(options ? { options } : {}),
+          ...(item.question.figure ? { figure: item.question.figure } : {}),
           status: answer?.status ?? 'unanswered',
           correct: answer?.correct ?? false,
           given: answer?.given ?? null,
@@ -381,7 +382,8 @@ export class ExamService {
           page: item.question.page,
           section: session.labelOf(item.question),
           ...(item.question.area ? { area: AREA_LABELS[item.question.area] } : {}),
-          ...(item.question.id.startsWith(BANK_PREFIX) ? { bankId: item.question.id.slice(BANK_PREFIX.length) } : {})
+          ...(item.question.id.startsWith(BANK_PREFIX) ? { bankId: item.question.id.slice(BANK_PREFIX.length) } : {}),
+          ...(item.question.figure ? { figure: item.question.figure } : {})
         }
       })
     }

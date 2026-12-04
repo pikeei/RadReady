@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-label="Two focused grids under the same focal spot. In A the lead strips lean toward the focal spot and the exposure below is even. In B the grid is upside down, the strips lean away, and the exposure below is dark only in the center.">
+<defs>
+  <linearGradient id="grid-cutoff" x1="0" x2="1">
+    <stop offset="0" stop-color="#ebe6da"/><stop offset=".35" stop-color="#16150f"/><stop offset=".65" stop-color="#16150f"/><stop offset="1" stop-color="#ebe6da"/>
+  </linearGradient>
+</defs>
+<rect x="109" y="20" width="12" height="8" fill="#f2b705"/><line x1="115" y1="28" x2="23" y2="160" stroke="#d8d2c3"/><line x1="115" y1="28" x2="207" y2="160" stroke="#d8d2c3"/><line x1="35" y1="180" x2="53.2" y2="150" stroke="#16150f" stroke-width="3"/><line x1="51" y1="180" x2="65.5" y2="150" stroke="#16150f" stroke-width="3"/><line x1="67" y1="180" x2="77.9" y2="150" stroke="#16150f" stroke-width="3"/><line x1="83" y1="180" x2="90.3" y2="150" stroke="#16150f" stroke-width="3"/><line x1="99" y1="180" x2="102.6" y2="150" stroke="#16150f" stroke-width="3"/><line x1="115" y1="180" x2="115.0" y2="150" stroke="#16150f" stroke-width="3"/><line x1="131" y1="180" x2="127.4" y2="150" stroke="#16150f" stroke-width="3"/><line x1="147" y1="180" x2="139.7" y2="150" stroke="#16150f" stroke-width="3"/><line x1="163" y1="180" x2="152.1" y2="150" stroke="#16150f" stroke-width="3"/><line x1="179" y1="180" x2="164.5" y2="150" stroke="#16150f" stroke-width="3"/><line x1="195" y1="180" x2="176.8" y2="150" stroke="#16150f" stroke-width="3"/>
+<rect x="339" y="20" width="12" height="8" fill="#f2b705"/><line x1="345" y1="28" x2="253" y2="160" stroke="#d8d2c3"/><line x1="345" y1="28" x2="437" y2="160" stroke="#d8d2c3"/><line x1="265" y1="180" x2="246.8" y2="150" stroke="#16150f" stroke-width="3"/><line x1="281" y1="180" x2="266.5" y2="150" stroke="#16150f" stroke-width="3"/><line x1="297" y1="180" x2="286.1" y2="150" stroke="#16150f" stroke-width="3"/><line x1="313" y1="180" x2="305.7" y2="150" stroke="#16150f" stroke-width="3"/><line x1="329" y1="180" x2="325.4" y2="150" stroke="#16150f" stroke-width="3"/><line x1="345" y1="180" x2="345.0" y2="150" stroke="#16150f" stroke-width="3"/><line x1="361" y1="180" x2="364.6" y2="150" stroke="#16150f" stroke-width="3"/><line x1="377" y1="180" x2="384.3" y2="150" stroke="#16150f" stroke-width="3"/><line x1="393" y1="180" x2="403.9" y2="150" stroke="#16150f" stroke-width="3"/><line x1="409" y1="180" x2="423.5" y2="150" stroke="#16150f" stroke-width="3"/><line x1="425" y1="180" x2="443.2" y2="150" stroke="#16150f" stroke-width="3"/>
+<rect x="35" y="200" width="160" height="16" fill="#16150f"/>
+<rect x="265" y="200" width="160" height="16" fill="url(#grid-cutoff)" stroke="#16150f" stroke-width=".5"/>
+<text x="35" y="236">EXPOSURE BELOW THE GRID</text>
+<text x="265" y="236">EXPOSURE BELOW THE GRID</text>
+<text x="108" y="276" class="strong" style="font-size:18px">A</text>
+<text x="338" y="276" class="strong" style="font-size:18px">B</text>
+<text x="132" y="28">FOCAL SPOT</text>
+</svg>

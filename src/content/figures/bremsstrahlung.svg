@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" role="img" aria-label="A fast electron passes close to the nucleus of a tungsten atom, is slowed and bent off course, and gives off an x-ray photon.">
+  <circle cx="230" cy="140" r="100" fill="none" stroke="#d8d2c3" stroke-width="1.2"/>
+  <circle cx="230" cy="140" r="64" fill="none" stroke="#d8d2c3" stroke-width="1.2"/>
+  <circle cx="230" cy="140" r="16" fill="#16150f"/>
+  <text x="224" y="145" style="fill:#f4f1ea;font-size:14px">+</text>
+  <text x="250" y="122" class="strong">NUCLEUS</text>
+  <path d="M20 120 L180 120 Q214 122 214 150 Q212 176 190 200 L120 270" fill="none" stroke="#16150f" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M150 113 L164 120 L150 127 Z" fill="#16150f"/>
+  <text x="24" y="108" class="strong">FAST ELECTRON IN</text>
+  <text x="130" y="276" class="strong">SLOWER ELECTRON OUT</text>
+  <path d="M222 168 q8 -8 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0" fill="none" stroke="#f2b705" stroke-width="3" transform="rotate(32 222 168)"/>
+  <text x="334" y="270" class="strong">X-RAY PHOTON</text>
+</svg>

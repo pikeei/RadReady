@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import type { ExamView } from '../../shared/api'
-import { Button, ChoiceRow, ErrorBanner, errorMessage, LETTERS, ReportLink } from './ui'
+import { Button, ChoiceRow, ErrorBanner, errorMessage, Figure, LETTERS, ReportLink } from './ui'
 
 interface Props {
   exam: ExamView
@@ -123,6 +123,7 @@ export function MockExamRunner({ exam, onFinish, onQuit }: Props) {
           >
             {question.prompt}
           </h2>
+          {question.figure && <Figure id={question.figure} className="mt-6" />}
           <div role="radiogroup" aria-label="Options" className="mt-8">
             {options.map((option, i) => (
               <ChoiceRow

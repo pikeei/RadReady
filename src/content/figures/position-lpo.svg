@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-label="Cross-section of a patient turned about 40 degrees, with the left posterior surface against the image receptor and the central ray coming from above.">
+  <!-- CR -->
+  <line x1="230" y1="10" x2="230" y2="92" stroke="#f2b705" stroke-width="3"/>
+  <path d="M222 86 L230 102 L238 86 Z" fill="#f2b705"/>
+  <text x="244" y="34" class="strong">CR</text>
+  <!-- patient cross-section, rotated -->
+  <g transform="rotate(32 230 170)">
+    <ellipse cx="230" cy="170" rx="150" ry="62" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+    <!-- spine near posterior surface -->
+    <circle cx="230" cy="214" r="13" fill="#16150f"/>
+    <!-- sternum near anterior surface -->
+    <rect x="222" y="112" width="16" height="9" fill="#5e5b52"/>
+    <text x="210" y="96" class="strong" transform="rotate(-32 230 96)">ANT</text>
+  </g>
+  <!-- IR -->
+  <rect x="70" y="268" width="320" height="12" fill="#16150f"/>
+  <text x="400" y="278" class="strong">IR</text>
+  <text x="82" y="96" class="strong" style="font-size:16px">R</text>
+  <text x="372" y="252" class="strong" style="font-size:16px">L</text>
+  <text x="120" y="298">LEFT POSTERIOR SURFACE AGAINST IR</text>
+  </svg>

@@ -185,3 +185,23 @@ export function ChoiceRow({
     </button>
   )
 }
+
+/** The question diagrams, bundled as SVG text so they pick up the page's fonts and stay sharp. */
+const FIGURES = import.meta.glob<string>('../../content/figures/*.svg', {
+  query: '?raw',
+  import: 'default',
+  eager: true
+})
+
+/** A question's diagram, drawn inline. Our own files only (src/content/figures), never user input. */
+export function Figure({ id, className = '' }: { id: string; className?: string }) {
+  const svg = FIGURES[`../../content/figures/${id}.svg`]
+  if (!svg) return null
+  return (
+    <div
+      className={`figure w-full max-w-xl border border-rule bg-white p-3 sm:p-4 ${className}`}
+      // biome-ignore lint/security/noDangerouslySetInnerHtml: trusted SVG files bundled from src/content/figures
+      dangerouslySetInnerHTML={{ __html: svg }}
+    />
+  )
+}

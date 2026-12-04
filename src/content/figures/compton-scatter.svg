@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" role="img" aria-label="An incoming x-ray photon strikes an outer-shell electron of an atom. The electron is knocked out, and a weaker photon leaves in a new direction.">
+  <circle cx="250" cy="140" r="96" fill="none" stroke="#d8d2c3" stroke-width="1.2"/>
+  <circle cx="250" cy="140" r="56" fill="none" stroke="#d8d2c3" stroke-width="1.2"/>
+  <circle cx="250" cy="140" r="14" fill="#16150f"/>
+  <circle cx="166" cy="94" r="7" fill="#5e5b52"/>
+  <path d="M14 94 q7 -9 14 0 t14 0 t14 0 t14 0 t14 0 t14 0 t14 0 t14 0 t14 0 t14 0" fill="none" stroke="#f2b705" stroke-width="3"/>
+  <text x="14" y="78" class="strong">INCOMING PHOTON</text>
+  <text x="60" y="148">OUTER-SHELL</text>
+  <text x="60" y="160">ELECTRON</text>
+  <path d="M166 94 L300 22" stroke="#16150f" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="306" y="26" class="strong">RECOIL ELECTRON</text>
+  <path d="M172 104 q-9 4 -6 14 t-6 14 t-6 14 t-6 14 t-6 14 t-6 14 t-6 14" fill="none" stroke="#f2b705" stroke-width="1.8"/>
+  <text x="44" y="232" class="strong">SCATTERED PHOTON</text>
+  <text x="44" y="246">WEAKER, NEW DIRECTION</text>
+</svg>

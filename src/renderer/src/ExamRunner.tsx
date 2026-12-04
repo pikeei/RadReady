@@ -7,6 +7,7 @@ import {
   ErrorBanner,
   errorMessage,
   explanationLines,
+  Figure,
   LETTERS,
   questionLabel,
   ReportLink
@@ -165,6 +166,7 @@ export function ExamRunner({ exam, onFinish, onQuit }: Props) {
         >
           {question.prompt}
         </h2>
+        {question.figure && <Figure id={question.figure} className="mt-6" />}
 
         {options ? (
           <div role="radiogroup" aria-label="Options" ref={optionsRef} tabIndex={-1} className="mt-7 outline-none">

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-label="Two side views of a chest containing fluid. In A the patient is erect, the fluid settles at the bottom with a flat horizontal surface, and the beam is horizontal. In B the patient is supine, the fluid spreads along the back, and the beam is vertical.">
+  <rect x="40" y="40" width="130" height="200" rx="40" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <path d="M41 180 L169 180 L169 200 Q169 240 129 240 L81 240 Q41 240 41 200 Z" fill="#5e5b52"/>
+  <line x1="40" y1="180" x2="170" y2="180" stroke="#f2b705" stroke-width="3"/>
+  <text x="54" y="172">AIR</text>
+  <text x="62" y="216" style="fill:#f4f1ea">FLUID</text>
+  <line x1="200" y1="140" x2="176" y2="140" stroke="#16150f" stroke-width="2"/>
+  <path d="M184 133 L172 140 L184 147 Z" fill="#16150f"/>
+  <text x="182" y="128" class="strong">BEAM</text>
+  <text x="96" y="284" class="strong" style="font-size:18px">A</text>
+  <text x="70" y="30">ERECT</text>
+  <rect x="246" y="150" width="200" height="90" rx="30" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <path d="M247 216 L445 216 L445 210 Q445 240 415 240 L277 240 Q247 240 247 210 Z" fill="#5e5b52"/>
+  <rect x="236" y="244" width="220" height="8" fill="#16150f"/>
+  <line x1="346" y1="70" x2="346" y2="138" stroke="#16150f" stroke-width="2"/>
+  <path d="M339 130 L346 144 L353 130 Z" fill="#16150f"/>
+  <text x="356" y="96" class="strong">BEAM</text>
+  <text x="338" y="284" class="strong" style="font-size:18px">B</text>
+  <text x="300" y="140">SUPINE</text>
+</svg>

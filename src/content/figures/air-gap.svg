@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-label="The primary beam passes through the patient to an image receptor placed several inches away. Scattered rays leave the patient at angles and many miss the receptor across the gap.">
+  <line x1="230" y1="14" x2="230" y2="54" stroke="#f2b705" stroke-width="3"/>
+  <path d="M222 48 L230 64 L238 48 Z" fill="#f2b705"/>
+  <text x="244" y="34" class="strong">PRIMARY BEAM</text>
+  <rect x="130" y="70" width="200" height="80" rx="10" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <text x="146" y="94" class="strong">PATIENT</text>
+  <g stroke="#5e5b52" stroke-width="1.2">
+    <line x1="230" y1="120" x2="60" y2="250"/>
+    <line x1="230" y1="120" x2="110" y2="250"/>
+    <line x1="230" y1="120" x2="350" y2="250"/>
+    <line x1="230" y1="120" x2="400" y2="250"/>
+    <line x1="230" y1="120" x2="196" y2="250"/>
+    <line x1="230" y1="120" x2="264" y2="250"/>
+  </g>
+  <line x1="230" y1="150" x2="230" y2="250" stroke="#16150f" stroke-width="2"/>
+  <rect x="160" y="250" width="140" height="12" fill="#16150f"/>
+  <text x="310" y="260" class="strong">IR</text>
+  <line x1="350" y1="150" x2="350" y2="248" stroke="#16150f"/>
+  <line x1="344" y1="150" x2="356" y2="150" stroke="#16150f"/>
+  <line x1="344" y1="248" x2="356" y2="248" stroke="#16150f"/>
+  <text x="362" y="204" class="strong">GAP</text>
+  <text x="24" y="284">SCATTERED RAYS THAT MISS THE IR</text>
+</svg>

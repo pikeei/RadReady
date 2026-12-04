@@ -1,3 +1,4 @@
+import figures from '../content/bank/figures.json'
 import imageProduction from '../content/bank/image-production.json'
 import imageProduction2 from '../content/bank/image-production-2.json'
 import patientCare from '../content/bank/patient-care.json'
@@ -25,6 +26,8 @@ export interface BankEntry {
   options: string[]
   answer: number
   explanation: string
+  /** A diagram in src/content/figures, shown above the options. */
+  figure?: string
 }
 
 /** Prefix of bank question ids, so they never clash with an imported document's "<id>/..." ids. */
@@ -58,7 +61,8 @@ export function toQuestion(entry: BankEntry): Question {
     termKey: `${BANK_PREFIX}${entry.id}`,
     quality: 1,
     area,
-    topic: entry.topic
+    topic: entry.topic,
+    ...(entry.figure ? { figure: entry.figure } : {})
   }
 }
 
@@ -72,5 +76,6 @@ export const BUILT_IN_BANK: Question[] = [
   ...imageProduction2,
   ...procedures,
   ...procedures2,
-  ...procedures3
+  ...procedures3,
+  ...figures
 ].map(toQuestion)

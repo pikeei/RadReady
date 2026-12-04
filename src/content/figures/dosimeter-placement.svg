@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" role="img" aria-label="A radiographer wearing a lead apron. Badge 1 is clipped at the collar, outside the apron. Badge 2 is at the waist, under the apron.">
+  <circle cx="230" cy="52" r="28" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <rect x="218" y="78" width="24" height="16" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <path d="M170 98 Q230 86 290 98 L300 300 L160 300 Z" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <path d="M182 112 L278 112 L288 290 L172 290 Z" fill="#5e5b52" opacity=".75"/>
+  <text x="196" y="210" style="fill:#f4f1ea">LEAD APRON</text>
+  <rect x="244" y="94" width="16" height="12" fill="#f2b705" stroke="#16150f"/>
+  <line x1="262" y1="100" x2="330" y2="84" stroke="#16150f"/>
+  <text x="334" y="80" class="strong">1</text>
+  <text x="334" y="94">AT THE COLLAR,</text>
+  <text x="334" y="106">OUTSIDE THE APRON</text>
+  <rect x="222" y="238" width="16" height="12" fill="none" stroke="#f2b705" stroke-width="2" stroke-dasharray="3 2"/>
+  <line x1="240" y1="244" x2="330" y2="244" stroke="#16150f"/>
+  <text x="334" y="240" class="strong">2</text>
+  <text x="334" y="254">AT THE WAIST,</text>
+  <text x="334" y="266">UNDER THE APRON</text>
+</svg>

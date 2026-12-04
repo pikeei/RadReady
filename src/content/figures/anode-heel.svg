@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" role="img" aria-label="X-ray tube with cathode on the left and anode on the right. The beam is more intense on the cathode side, so the thick end of a wedge-shaped part is placed under the cathode.">
+  <!-- tube -->
+  <rect x="90" y="20" width="280" height="64" rx="32" fill="none" stroke="#16150f" stroke-width="1.5"/>
+  <rect x="120" y="44" width="34" height="16" fill="#16150f"/>
+  <text x="96" y="104" class="strong">CATHODE (−)</text>
+  <path d="M262 30 L330 30 L330 74 L290 74 Z" fill="#16150f"/>
+  <rect x="272" y="50" width="8" height="8" fill="#f2b705" transform="rotate(-58 276 54)"/>
+  <text x="282" y="104" class="strong">ANODE (+)</text>
+  <line x1="154" y1="52" x2="270" y2="54" stroke="#5e5b52" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="170" y="44">ELECTRONS</text>
+  <!-- beam -->
+  <path d="M276 60 L90 220 L370 220 Z" fill="#d8d2c3" opacity=".55"/>
+  <!-- intensity strip -->
+  <defs>
+    <linearGradient id="heel" x1="0" x2="1">
+      <stop offset="0" stop-color="#16150f"/><stop offset="1" stop-color="#d8d2c3"/>
+    </linearGradient>
+  </defs>
+  <rect x="90" y="224" width="280" height="14" fill="url(#heel)"/>
+  <text x="90" y="256">MORE INTENSE</text>
+  <text x="300" y="256">LESS</text>
+  <!-- part: thick end under cathode -->
+  <path d="M110 296 L110 268 L350 288 L350 296 Z" fill="#f2b705"/>
+  <text x="112" y="314" class="strong">THICK END</text>
+  <text x="292" y="314" class="strong">THIN END</text>
+  </svg>

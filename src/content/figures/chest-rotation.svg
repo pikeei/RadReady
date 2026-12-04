@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-label="Outline of a PA chest. The spinous processes run down the middle. The medial end of the right clavicle is much closer to the spine than the medial end of the left clavicle.">
+  <path d="M120 70 Q90 160 110 260 L210 260 L210 80 Q170 60 120 70 Z" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <path d="M340 70 Q370 160 350 260 L250 260 L250 80 Q290 60 340 70 Z" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <g fill="#16150f">
+    <rect x="224" y="40" width="12" height="9"/><rect x="224" y="56" width="12" height="9"/><rect x="224" y="72" width="12" height="9"/>
+    <rect x="224" y="88" width="12" height="9"/><rect x="224" y="104" width="12" height="9"/><rect x="224" y="120" width="12" height="9"/>
+  </g>
+  <path d="M80 56 Q150 44 214 70" fill="none" stroke="#5e5b52" stroke-width="8" stroke-linecap="round"/>
+  <path d="M380 56 Q330 44 264 74" fill="none" stroke="#5e5b52" stroke-width="8" stroke-linecap="round"/>
+  <line x1="214" y1="22" x2="230" y2="22" stroke="#f2b705" stroke-width="3"/>
+  <line x1="230" y1="22" x2="264" y2="22" stroke="#16150f" stroke-width="1.2"/>
+  <line x1="214" y1="16" x2="214" y2="28" stroke="#16150f"/><line x1="230" y1="16" x2="230" y2="28" stroke="#16150f"/><line x1="264" y1="16" x2="264" y2="28" stroke="#16150f"/>
+  <text x="70" y="40" class="strong">R</text>
+  <text x="380" y="40" class="strong">L</text>
+  <text x="120" y="290">PA CHEST · MEDIAL CLAVICLE ENDS TO THE SPINE</text>
+</svg>

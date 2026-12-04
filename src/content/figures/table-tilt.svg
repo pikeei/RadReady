@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-label="Two tilted tables with a patient lying on each. In A the head is lower than the feet; in B the head is higher than the feet.">
+  <!-- A: head down -->
+  <g transform="rotate(-12 120 150)">
+    <rect x="20" y="150" width="200" height="8" fill="#16150f"/>
+    <circle cx="44" cy="134" r="14" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+    <rect x="60" y="126" width="150" height="22" rx="11" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  </g>
+  <text x="20" y="190" class="strong">HEAD</text>
+  <text x="186" y="100" class="strong">FEET</text>
+  <text x="96" y="270" class="strong" style="font-size:18px">A</text>
+  <!-- B: head up -->
+  <g transform="rotate(12 340 150)">
+    <rect x="240" y="150" width="200" height="8" fill="#16150f"/>
+    <circle cx="264" cy="134" r="14" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+    <rect x="280" y="126" width="150" height="22" rx="11" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  </g>
+  <text x="248" y="104" class="strong">HEAD</text>
+  <text x="392" y="204" class="strong">FEET</text>
+  <text x="330" y="270" class="strong" style="font-size:18px">B</text>
+  <!-- floor line -->
+  <line x1="10" y1="244" x2="450" y2="244" stroke="#d8d2c3" stroke-width="1"/>
+  </svg>

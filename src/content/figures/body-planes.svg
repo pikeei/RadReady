@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-label="Cross-section of the body seen from the feet. Line A runs front to back through the middle, dividing right from left. Line B runs side to side through the middle, dividing front from back.">
+  <ellipse cx="230" cy="150" rx="160" ry="80" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <circle cx="230" cy="204" r="12" fill="#5e5b52"/>
+  <line x1="230" y1="40" x2="230" y2="260" stroke="#16150f" stroke-width="2"/>
+  <text x="238" y="48" class="strong" style="font-size:18px">A</text>
+  <line x1="40" y1="150" x2="420" y2="150" stroke="#f2b705" stroke-width="3"/>
+  <text x="426" y="156" class="strong" style="font-size:18px">B</text>
+  <text x="206" y="84">ANT</text>
+  <text x="202" y="226" style="fill:#16150f">POST</text>
+  <text x="92" y="128" class="strong">R</text>
+  <text x="362" y="128" class="strong">L</text>
+  <text x="140" y="290">SEEN FROM THE PATIENT'S FEET</text>
+</svg>

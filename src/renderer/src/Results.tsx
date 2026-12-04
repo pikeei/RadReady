@@ -1,5 +1,5 @@
 import type { ExamSummary, QuestionType } from '../../shared/api'
-import { Button, Card, explanationLines, ScoreBar, scoreColor, TYPE_LABELS } from './ui'
+import { Button, Card, explanationLines, Figure, ScoreBar, scoreColor, TYPE_LABELS } from './ui'
 
 interface Props {
   summary: ExamSummary
@@ -106,6 +106,7 @@ export function Results({ summary, onRetake, onDone }: Props) {
                   {STATUS_LABELS[r.status]}
                 </span>
               </div>
+              {r.figure && <Figure id={r.figure} className="mt-3 max-w-sm" />}
               <p className="mt-1 text-sm">
                 <span className="text-slate-500">Your answer: </span>
                 {r.given ?? <em className="text-slate-400">none</em>}

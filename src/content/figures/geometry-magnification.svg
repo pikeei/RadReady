@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" role="img" aria-label="Focal spot above a part and an image receptor; the image of the part is larger than the part. SID, SOD and OID are marked.">
+  <!-- beam edges -->
+  <line x1="270" y1="34" x2="130" y2="270" stroke="#c6bba2" stroke-width="1"/>
+  <line x1="270" y1="34" x2="410" y2="270" stroke="#c6bba2" stroke-width="1"/>
+  <!-- rays through the part's edges -->
+  <line x1="270" y1="34" x2="187" y2="270" stroke="#5e5b52" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="270" y1="34" x2="353" y2="270" stroke="#5e5b52" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <!-- focal spot -->
+  <rect x="260" y="24" width="20" height="10" fill="#f2b705"/>
+  <text x="292" y="33" class="strong">FOCAL SPOT</text>
+  <!-- part -->
+  <rect x="231" y="140" width="78" height="16" fill="#16150f"/>
+  <text x="320" y="152" class="strong">PART</text>
+  <!-- image on IR -->
+  <rect x="187" y="262" width="166" height="8" fill="#f2b705"/>
+  <rect x="120" y="270" width="300" height="12" fill="#16150f"/>
+  <text x="430" y="280" class="strong">IR</text>
+  <text x="236" y="300">IMAGE OF PART</text>
+  <!-- dimensions -->
+  <g stroke="#16150f" stroke-width="1">
+    <line x1="40" y1="29" x2="40" y2="276"/><line x1="34" y1="29" x2="46" y2="29"/><line x1="34" y1="276" x2="46" y2="276"/>
+    <line x1="84" y1="29" x2="84" y2="148"/><line x1="78" y1="29" x2="90" y2="29"/><line x1="78" y1="148" x2="90" y2="148"/>
+    <line x1="84" y1="152" x2="84" y2="276"/><line x1="78" y1="276" x2="90" y2="276"/>
+  </g>
+  <g stroke="#d8d2c3" stroke-width="1" stroke-dasharray="2 3">
+    <line x1="46" y1="29" x2="258" y2="29"/><line x1="90" y1="148" x2="229" y2="148"/>
+  </g>
+  <text x="12" y="156" class="strong" transform="rotate(-90 12 156)">SID</text>
+  <text x="100" y="94" class="strong">SOD</text>
+  <text x="100" y="218" class="strong">OID</text>
+  </svg>

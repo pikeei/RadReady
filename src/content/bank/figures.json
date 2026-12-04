@@ -1,0 +1,372 @@
+[
+  {
+    "id": "fig-001",
+    "area": "image-production",
+    "topic": "Image quality and geometry",
+    "figure": "geometry-magnification",
+    "stem": "In the setup shown, the SID is 40 in and the OID is 8 in. What is the magnification factor?",
+    "options": ["0.8", "1.2", "1.25", "5"],
+    "answer": 2,
+    "explanation": "SOD = SID − OID = 32 in, and MF = SID ÷ SOD = 40 ÷ 32 = 1.25."
+  },
+  {
+    "id": "fig-002",
+    "area": "image-production",
+    "topic": "Image quality and geometry",
+    "figure": "geometry-magnification",
+    "stem": "Which change to the setup shown would reduce magnification of the part?",
+    "options": [
+      "Moving the part closer to the IR",
+      "Moving the focal spot closer to the part",
+      "Raising the part toward the tube",
+      "Using a larger focal spot"
+    ],
+    "answer": 0,
+    "explanation": "Magnification depends on the ratio of SID to SOD; reducing the OID brings the image size closer to the true size."
+  },
+  {
+    "id": "fig-003",
+    "area": "safety",
+    "topic": "Time, distance and shielding",
+    "figure": "inverse-square",
+    "stem": "In the diagram, the radiation that covers one area at distance d covers four areas at 2d. The intensity at 2d is",
+    "options": ["one half of that at d", "one quarter of that at d", "the same as at d", "twice that at d"],
+    "answer": 1,
+    "explanation": "By the inverse square law, doubling the distance spreads the beam over four times the area, so intensity falls to one quarter."
+  },
+  {
+    "id": "fig-004",
+    "area": "image-production",
+    "topic": "X-ray tube, circuit and beam",
+    "figure": "anode-heel",
+    "stem": "Based on the diagram, where should the thicker end of a part be placed?",
+    "options": [
+      "Under the anode end",
+      "At the center of the field only",
+      "Under the cathode end",
+      "It makes no difference"
+    ],
+    "answer": 2,
+    "explanation": "The beam is more intense on the cathode side, so the thicker part goes there to even out the exposure."
+  },
+  {
+    "id": "fig-005",
+    "area": "image-production",
+    "topic": "X-ray tube, circuit and beam",
+    "figure": "line-focus",
+    "stem": "The diagram shows electrons striking a long strip of the angled anode face, which projects as a much smaller spot toward the IR. This is the",
+    "options": ["anode heel effect", "inverse square law", "space charge effect", "line focus principle"],
+    "answer": 3,
+    "explanation": "Because the target is angled, the effective focal spot is smaller than the actual focal spot: the line focus principle. It gives good detail while spreading the heat."
+  },
+  {
+    "id": "fig-006",
+    "area": "image-production",
+    "topic": "Grids and scatter control",
+    "figure": "grid-ratio",
+    "stem": "What is the ratio of the grid shown?",
+    "options": ["4:1", "8:1", "12:1", "16:1"],
+    "answer": 1,
+    "explanation": "Grid ratio is strip height divided by interspace width: 2.4 mm ÷ 0.3 mm = 8, an 8:1 grid."
+  },
+  {
+    "id": "fig-007",
+    "area": "image-production",
+    "topic": "Grids and scatter control",
+    "figure": "grid-upside-down",
+    "stem": "Grid B is a focused grid placed upside down. Compared with A, its image shows",
+    "options": [
+      "even exposure throughout",
+      "exposure only at the edges",
+      "a moiré pattern",
+      "exposure in the center, with cutoff toward the edges"
+    ],
+    "answer": 3,
+    "explanation": "The middle strips still let the central rays through, but the outer strips lean away from the divergent beam and absorb it."
+  },
+  {
+    "id": "fig-008",
+    "area": "image-production",
+    "topic": "Grids and scatter control",
+    "figure": "air-gap",
+    "stem": "The technique shown, with the IR placed some distance from the patient so that scattered rays miss it, is the",
+    "options": [
+      "air-gap technique",
+      "use of a compensating filter",
+      "use of a moving grid",
+      "positive beam limitation"
+    ],
+    "answer": 0,
+    "explanation": "An air gap between the part and the IR has an effect similar to a grid: diverging scatter bypasses the receptor."
+  },
+  {
+    "id": "fig-009",
+    "area": "image-production",
+    "topic": "Grids and scatter control",
+    "figure": "collimation-scatter",
+    "stem": "Compared with the wide field in A, the collimated field in B produces",
+    "options": [
+      "more scatter and higher contrast",
+      "less scatter, better contrast and lower patient dose",
+      "the same amount of scatter",
+      "a higher patient dose"
+    ],
+    "answer": 1,
+    "explanation": "Beam restriction irradiates less tissue, so less scatter is produced, contrast improves and patient dose falls."
+  },
+  {
+    "id": "fig-010",
+    "area": "safety",
+    "topic": "Radiation physics and filtration",
+    "figure": "hvl-curve",
+    "stem": "According to the graph, the half-value layer of this beam is",
+    "options": ["1.5 mm Al", "3 mm Al", "6 mm Al", "10 mm Al"],
+    "answer": 1,
+    "explanation": "The HVL is the thickness that halves the intensity: the curve crosses 50% at 3 mm of aluminum."
+  },
+  {
+    "id": "fig-011",
+    "area": "safety",
+    "topic": "Radiation physics and filtration",
+    "figure": "hvl-curve",
+    "stem": "From the graph, about how much aluminum reduces this beam to 25% of its original intensity?",
+    "options": ["1.5 mm", "3 mm", "4.5 mm", "6 mm"],
+    "answer": 3,
+    "explanation": "Two half-value layers leave 25%: 2 × 3 mm = 6 mm of aluminum."
+  },
+  {
+    "id": "fig-012",
+    "area": "image-production",
+    "topic": "Image quality and geometry",
+    "figure": "contrast-scale",
+    "stem": "Strip B shows many shades of gray between white and black. Compared with A, strip B represents",
+    "options": [
+      "short-scale, high contrast, as from a lower kVp",
+      "the same contrast as A",
+      "long-scale, low contrast, as from a higher kVp",
+      "higher contrast, as from a higher mAs"
+    ],
+    "answer": 2,
+    "explanation": "More shades of gray means a longer scale and lower contrast, which higher kVp produces."
+  },
+  {
+    "id": "fig-013",
+    "area": "image-production",
+    "topic": "X-ray tube, circuit and beam",
+    "figure": "bremsstrahlung",
+    "stem": "The interaction shown, in which an electron is slowed and bent by the nucleus and gives off a photon, produces",
+    "options": ["characteristic radiation", "Compton scatter", "bremsstrahlung radiation", "photoelectric absorption"],
+    "answer": 2,
+    "explanation": "Braking (bremsstrahlung) radiation is produced when electrons are slowed by the nuclear field; it makes up most of the beam."
+  },
+  {
+    "id": "fig-014",
+    "area": "safety",
+    "topic": "Radiation physics and filtration",
+    "figure": "compton-scatter",
+    "stem": "The interaction shown, in which a photon ejects an outer-shell electron and continues in a new direction with less energy, is",
+    "options": ["Compton scatter", "photoelectric absorption", "coherent scatter", "pair production"],
+    "answer": 0,
+    "explanation": "In Compton scatter the photon gives part of its energy to an outer-shell electron and scatters; it is the main source of occupational exposure."
+  },
+  {
+    "id": "fig-015",
+    "area": "safety",
+    "topic": "Barriers and protective apparel",
+    "figure": "room-barriers",
+    "stem": "In the room shown, the primary beam can be directed at wall A. Wall A must therefore be a",
+    "options": ["secondary barrier", "primary barrier", "leakage barrier", "control booth wall"],
+    "answer": 1,
+    "explanation": "Any wall the useful beam can be aimed at is a primary barrier, usually with 1/16 in of lead."
+  },
+  {
+    "id": "fig-016",
+    "area": "safety",
+    "topic": "Barriers and protective apparel",
+    "figure": "room-barriers",
+    "stem": "The control booth partition B, which the primary beam is never aimed at, is a",
+    "options": ["primary barrier", "filtration device", "secondary barrier", "beam restrictor"],
+    "answer": 2,
+    "explanation": "The booth protects only from scatter and leakage, so it is a secondary barrier, usually with 1/32 in of lead."
+  },
+  {
+    "id": "fig-017",
+    "area": "safety",
+    "topic": "Personnel monitoring",
+    "figure": "dosimeter-placement",
+    "stem": "During fluoroscopy, a radiographer who wears a single dosimeter should wear it at",
+    "options": [
+      "position 2, at the waist under the apron",
+      "the wrist",
+      "the chest, inside the apron",
+      "position 1, at the collar outside the apron"
+    ],
+    "answer": 3,
+    "explanation": "Worn at the collar outside the apron, it records the dose to the unprotected head, neck and eyes."
+  },
+  {
+    "id": "fig-018",
+    "area": "safety",
+    "topic": "Dose limits and pregnancy",
+    "figure": "dosimeter-placement",
+    "stem": "A radiographer who has declared a pregnancy wears a second dosimeter at position 2. It estimates the dose to the",
+    "options": ["embryo or fetus", "thyroid", "lens of the eye", "hands"],
+    "answer": 0,
+    "explanation": "A dosimeter at the waist, under the apron, estimates the dose to the embryo or fetus."
+  },
+  {
+    "id": "fig-019",
+    "area": "procedures",
+    "topic": "Landmarks and terminology",
+    "figure": "position-lpo",
+    "stem": "The position shown, seen from the patient's feet with the left posterior surface against the IR, is",
+    "options": ["RPO", "LPO", "RAO", "LAO"],
+    "answer": 1,
+    "explanation": "Left posterior oblique: the patient is supine and turned so the left back is against the IR."
+  },
+  {
+    "id": "fig-020",
+    "area": "procedures",
+    "topic": "Landmarks and terminology",
+    "figure": "position-rao",
+    "stem": "The position shown, seen from the patient's feet with the right anterior surface against the IR, is",
+    "options": ["LAO", "LPO", "RAO", "RPO"],
+    "answer": 2,
+    "explanation": "Right anterior oblique: the patient is prone and turned so the right front is against the IR, as for the sternum or an esophagram."
+  },
+  {
+    "id": "fig-021",
+    "area": "procedures",
+    "topic": "Abdomen and GI studies",
+    "figure": "decubitus-free-air",
+    "stem": "In the left lateral decubitus position shown, where does a small amount of free air collect?",
+    "options": [
+      "Along the left flank, next to the table",
+      "Over the spine",
+      "In the pelvis",
+      "Under the uppermost right abdominal wall, over the liver"
+    ],
+    "answer": 3,
+    "explanation": "Air rises to the highest point, the right side, where it shows against the liver; a horizontal beam is needed to see it."
+  },
+  {
+    "id": "fig-022",
+    "area": "patient-care",
+    "topic": "Patient handling and tubes",
+    "figure": "table-tilt",
+    "stem": "Which table shows the Trendelenburg position?",
+    "options": [
+      "Table A, head lower than the feet",
+      "Table B, head higher than the feet",
+      "Both tables",
+      "Neither table"
+    ],
+    "answer": 0,
+    "explanation": "In Trendelenburg the table is tilted so the head is lower than the feet."
+  },
+  {
+    "id": "fig-023",
+    "area": "patient-care",
+    "topic": "Patient handling and tubes",
+    "figure": "table-tilt",
+    "stem": "Table B, with the head end raised, shows which position?",
+    "options": ["Trendelenburg", "Fowler", "Sims", "Lithotomy"],
+    "answer": 1,
+    "explanation": "In Fowler position the head end is raised."
+  },
+  {
+    "id": "fig-024",
+    "area": "procedures",
+    "topic": "Spine",
+    "figure": "cervical-ap-axial",
+    "stem": "For the AP axial projection of the cervical spine shown, the angle marked ?° is",
+    "options": ["0 degrees", "5 degrees caudad", "15 to 20 degrees cephalad", "35 degrees cephalad"],
+    "answer": 2,
+    "explanation": "A 15- to 20-degree cephalad angle matches the slope of the vertebral bodies and opens the intervertebral disk spaces."
+  },
+  {
+    "id": "fig-025",
+    "area": "procedures",
+    "topic": "Knee, hip and pelvis",
+    "figure": "sacrum-coccyx-angles",
+    "stem": "Which arrow shows the central ray for an AP projection of the coccyx?",
+    "options": [
+      "Arrow A, about 15 degrees toward the head",
+      "Arrow B, about 10 degrees toward the feet",
+      "Either arrow",
+      "Neither; the central ray is perpendicular"
+    ],
+    "answer": 1,
+    "explanation": "The coccyx curves forward, so the central ray is angled 10 degrees caudad, centered about 2 in above the pubic symphysis."
+  },
+  {
+    "id": "fig-026",
+    "area": "procedures",
+    "topic": "Knee, hip and pelvis",
+    "figure": "sacrum-coccyx-angles",
+    "stem": "Arrow A, angled about 15 degrees toward the head, is used for the",
+    "options": ["AP sacrum", "AP coccyx", "lateral lumbar spine", "AP hip"],
+    "answer": 0,
+    "explanation": "The AP sacrum uses a 15-degree cephalad angle, centered midway between the pubic symphysis and the ASIS."
+  },
+  {
+    "id": "fig-027",
+    "area": "procedures",
+    "topic": "Skull, sinuses and facial bones",
+    "figure": "towne-angle",
+    "stem": "For the AP axial (Towne) projection shown, the angle marked ?° between the central ray and the OML is",
+    "options": ["15 degrees caudad", "30 degrees caudad", "37 degrees cephalad", "45 degrees cephalad"],
+    "answer": 1,
+    "explanation": "With the OML perpendicular to the IR, the central ray is angled 30 degrees caudad to show the occipital bone without superimposition."
+  },
+  {
+    "id": "fig-028",
+    "area": "procedures",
+    "topic": "Chest and bony thorax",
+    "figure": "chest-air-fluid",
+    "stem": "Panel A shows an air-fluid level. To demonstrate such a level, the x-ray beam must be",
+    "options": [
+      "vertical, with the patient supine",
+      "angled 15 degrees caudad",
+      "directed through the back only",
+      "horizontal"
+    ],
+    "answer": 3,
+    "explanation": "A level shows only when the beam is parallel to the fluid surface, so erect and decubitus images use a horizontal beam."
+  },
+  {
+    "id": "fig-029",
+    "area": "procedures",
+    "topic": "Chest and bony thorax",
+    "figure": "chest-rotation",
+    "stem": "On the PA chest outlined, the medial ends of the clavicles are unequal distances from the spine. This indicates",
+    "options": ["rotation", "poor inspiration", "patient motion", "too much kVp"],
+    "answer": 0,
+    "explanation": "Without rotation, the medial clavicle ends are equidistant from the spine; unequal distances mean the chest was rotated."
+  },
+  {
+    "id": "fig-030",
+    "area": "procedures",
+    "topic": "Landmarks and terminology",
+    "figure": "body-planes",
+    "stem": "Line B, which divides the body into anterior and posterior parts, lies in the",
+    "options": ["midsagittal plane", "midcoronal plane", "transverse plane", "oblique plane"],
+    "answer": 1,
+    "explanation": "The midcoronal plane divides the body into front and back halves; the midsagittal plane (line A) divides it into right and left."
+  },
+  {
+    "id": "fig-031",
+    "area": "procedures",
+    "topic": "Chest and bony thorax",
+    "figure": "chest-apical-axial",
+    "stem": "With the patient AP as shown, the central ray is angled 15 to 20 degrees toward the head in order to",
+    "options": [
+      "reduce magnification of the heart",
+      "show the costophrenic angles",
+      "project the clavicles above the lung apices",
+      "remove the scapulae from the lung fields"
+    ],
+    "answer": 2,
+    "explanation": "The cephalad angle projects the clavicles above the apices, showing the parts of the lungs that lie behind them."
+  }
+]

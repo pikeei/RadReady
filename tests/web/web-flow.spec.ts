@@ -84,6 +84,25 @@ test('review and finish on the last question brings the finish box into view', a
   await expect(page.getByTestId('score')).toHaveText(/^\d+%$/)
 })
 
+test('shows a diagram with the questions that have one', async ({ page }) => {
+  // This topic has fewer than 20 questions, so a session includes all of them, diagrams too.
+  await page.goto('./')
+  await page.getByLabel('Area', { exact: true }).selectOption('patient-care')
+  await page.getByLabel('Topic', { exact: true }).selectOption('Patient handling and tubes')
+  await page.getByRole('button', { name: 'Practise Patient handling and tubes' }).click()
+  let diagrams = 0
+  for (;;) {
+    await expect(page.getByTestId('question-prompt')).toBeVisible()
+    if ((await page.locator('.figure svg[role="img"]').count()) > 0) diagrams++
+    await page.getByRole('radio').first().click()
+    await page.getByRole('button', { name: 'Check answer' }).click()
+    const next = page.getByRole('button', { name: 'Next question' })
+    if ((await next.count()) === 0) break
+    await next.click()
+  }
+  expect(diagrams).toBeGreaterThanOrEqual(2)
+})
+
 test('practises one topic, and the header name returns to Study', async ({ page }) => {
   await page.goto('./')
   await page.getByLabel('Area', { exact: true }).selectOption('safety')

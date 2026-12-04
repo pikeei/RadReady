@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" role="img" aria-label="Patient lying on the left side on a table, seen from the feet. A horizontal central ray enters from the front, the image receptor stands behind the back, and free air rises to the uppermost right side.">
+  <!-- table -->
+  <rect x="90" y="270" width="280" height="12" fill="#16150f"/>
+  <text x="380" y="280" class="strong">TABLE</text>
+  <!-- body, lying on its left side: right side up -->
+  <ellipse cx="230" cy="160" rx="72" ry="108" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <!-- spine near the posterior (right of drawing) -->
+  <circle cx="278" cy="160" r="13" fill="#16150f"/>
+  <!-- free air: a crescent under the uppermost (right) abdominal wall -->
+  <path d="M190 72 Q230 44 270 72 Q230 62 190 72 Z" fill="#f2b705"/>
+  <text x="60" y="60" class="strong">AIR RISES</text>
+  <line x1="134" y1="56" x2="196" y2="66" stroke="#16150f" stroke-width="1"/>
+  <text x="222" y="40" class="strong" style="font-size:16px">R</text>
+  <text x="223" y="252" class="strong" style="font-size:16px">L</text>
+  <text x="168" y="146">ANT</text>
+  <text x="288" y="196">POST</text>
+  <!-- IR behind the back, vertical -->
+  <rect x="324" y="56" width="12" height="208" fill="#16150f"/>
+  <text x="344" y="160" class="strong">IR</text>
+  <!-- horizontal CR from the front -->
+  <line x1="40" y1="160" x2="138" y2="160" stroke="#f2b705" stroke-width="3"/>
+  <path d="M134 152 L150 160 L134 168 Z" fill="#f2b705"/>
+  <text x="40" y="150" class="strong">CR</text>
+  <text x="40" y="184">HORIZONTAL BEAM</text>
+  </svg>

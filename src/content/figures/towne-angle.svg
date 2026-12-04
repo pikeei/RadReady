@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-label="Side view of a supine patient's skull with the back of the head on the image receptor, the chin tucked so the orbitomeatal line is vertical. The central ray is angled from the vertical toward the feet.">
+  <rect x="80" y="262" width="300" height="10" fill="#16150f"/>
+  <text x="390" y="272" class="strong">IR</text>
+  <ellipse cx="230" cy="180" rx="96" ry="80" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <path d="M276 106 L300 96 L292 120 Z" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <circle cx="250" cy="132" r="5" fill="#16150f"/>
+  <circle cx="250" cy="206" r="5" fill="#16150f"/>
+  <line x1="250" y1="80" x2="250" y2="250" stroke="#5e5b52" stroke-dasharray="5 4"/>
+  <text x="258" y="146">OUTER CANTHUS</text>
+  <text x="258" y="220">EAM</text>
+  <text x="258" y="84" class="strong">OML</text>
+  <line x1="161" y1="14" x2="250" y2="168" stroke="#f2b705" stroke-width="3"/>
+  <path d="M240 162 L252 176 L254 158 Z" fill="#f2b705"/>
+  <path d="M250 88 A80 80 0 0 0 210 99" fill="none" stroke="#16150f" stroke-width="1.2"/>
+  <text x="214" y="84" class="strong">?°</text>
+  <text x="124" y="24" class="strong">CR</text>
+  <text x="20" y="292">← VERTEX</text>
+  <text x="340" y="292">FEET →</text>
+</svg>

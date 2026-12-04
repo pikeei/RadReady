@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-label="Side view of a supine patient's pelvis on the table, head to the left. Arrow A is angled toward the head. Arrow B is angled toward the feet. Both aim at the sacrum and coccyx.">
+  <rect x="30" y="250" width="400" height="10" fill="#16150f"/>
+  <text x="34" y="282">← HEAD</text>
+  <text x="372" y="282">FEET →</text>
+  <path d="M90 250 Q90 170 170 160 L330 160 Q400 170 400 250 Z" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <path d="M170 236 Q230 250 276 232 Q300 222 312 210" fill="none" stroke="#5e5b52" stroke-width="9" stroke-linecap="round"/>
+  <path d="M312 210 L326 200" stroke="#16150f" stroke-width="6" stroke-linecap="round"/>
+  <text x="186" y="226">SACRUM</text>
+  <text x="330" y="196">COCCYX</text>
+  <line x1="296" y1="30" x2="246" y2="216" stroke="#f2b705" stroke-width="3"/>
+  <path d="M238 206 L244 224 L254 208 Z" fill="#f2b705"/>
+  <text x="304" y="34" class="strong" style="font-size:18px">A</text>
+  <line x1="290" y1="40" x2="316" y2="200" stroke="#16150f" stroke-width="3"/>
+  <path d="M308 192 L318 208 L322 190 Z" fill="#16150f"/>
+  <text x="264" y="48" class="strong" style="font-size:18px">B</text>
+</svg>

@@ -39,6 +39,8 @@ export interface Question {
   area?: ContentArea
   /** Topic within the area, for built-in bank questions ("Dose limits", "Grids"). */
   topic?: string
+  /** Built-in bank only: the diagram shown with the question (src/content/figures/<figure>.svg). */
+  figure?: string
 }
 
 /** Where an option comes from: every option is a term defined somewhere in the document. */

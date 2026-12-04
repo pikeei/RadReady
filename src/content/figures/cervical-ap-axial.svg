@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" role="img" aria-label="Side view of an erect patient with the back against the image receptor. The central ray is angled 15 to 20 degrees toward the head to pass through the cervical disk spaces.">
+  <!-- IR behind the patient -->
+  <rect x="330" y="30" width="12" height="260" fill="#16150f"/>
+  <text x="350" y="40" class="strong">IR</text>
+  <!-- patient side profile: head, neck, torso (facing left) -->
+  <circle cx="290" cy="76" r="34" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <rect x="270" y="104" width="44" height="60" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <rect x="240" y="160" width="88" height="130" rx="18" fill="#ebe6da" stroke="#16150f" stroke-width="1.5"/>
+  <!-- cervical vertebrae, sloping -->
+  <g fill="#5e5b52">
+    <rect x="300" y="112" width="12" height="7" transform="rotate(-15 306 115)"/>
+    <rect x="300" y="124" width="12" height="7" transform="rotate(-15 306 127)"/>
+    <rect x="300" y="136" width="12" height="7" transform="rotate(-15 306 139)"/>
+    <rect x="300" y="148" width="12" height="7" transform="rotate(-15 306 151)"/>
+  </g>
+  <!-- horizontal reference -->
+  <line x1="60" y1="190" x2="300" y2="190" stroke="#d8d2c3" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- CR angled cephalad ~18 degrees, aimed at C4 -->
+  <line x1="60" y1="190" x2="292" y2="133" stroke="#f2b705" stroke-width="3"/>
+  <path d="M286 126 L304 130 L290 142 Z" fill="#f2b705"/>
+  <path d="M150 190 A90 90 0 0 0 147 168" fill="none" stroke="#16150f" stroke-width="1.2"/>
+  <text x="160" y="182" class="strong">?°</text>
+  <text x="40" y="214" class="strong">CR</text>
+  <text x="96" y="104">TOWARD THE HEAD</text>
+  </svg>
